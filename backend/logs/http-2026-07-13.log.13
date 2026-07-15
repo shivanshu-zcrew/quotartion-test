@@ -1,0 +1,1066 @@
+2026-07-13 16:49:33 [INFO]: Starting application initialization...
+2026-07-13 16:49:33 [INFO]: 🚀 Server running on port 4000
+2026-07-13 16:49:33 [INFO]: 📡 Environment: production
+2026-07-13 16:49:33 [INFO]: MongoDB connected: 13.232.237.47
+2026-07-13 16:49:33 [INFO]: Database connected successfully
+2026-07-13 16:49:33 [WARN]: Redis connection failed, continuing without cache: Invalid URL
+2026-07-13 16:49:33 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 16:49:33 [INFO]: Application initialization completed
+2026-07-13 16:49:33 [INFO]: TRN expiry job: scheduled (0 2 * * *)
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 204 0 - 4.077 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.251 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc 204 0 - 0.138 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.175 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.105 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566248 204 0 - 0.108 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.099 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566248 204 0 - 0.235 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/companies 204 0 - 0.113 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.112 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.158 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.081 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/companies 204 0 - 0.141 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.097 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.081 ms
+2026-07-13 16:49:53 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.069 ms
+2026-07-13 16:49:54 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.258 ms
+2026-07-13 16:49:54 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.101 ms
+2026-07-13 16:49:54 [INFO]: GET /api/exchange-rates/supported - 200 (44ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"44ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/exchange-rates/supported 200 777 - 46.395 ms
+2026-07-13 16:49:54 [INFO]: GET /api/exchange-rates/supported - 200 (40ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"40ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/exchange-rates/supported 200 777 - 40.158 ms
+2026-07-13 16:49:54 [INFO]: GET /api/customers/gcc-countries - 200 (145ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"145ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/customers/gcc-countries 304 - - 145.742 ms
+2026-07-13 16:49:54 [INFO]: GET /api/customers/currencies - 200 (176ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"176ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/customers/currencies 304 - - 176.266 ms
+2026-07-13 16:49:54 [INFO]: Ops dashboard stats fetched successfully {"totalQuotations":21,"pendingReview":5,"awaitingAdmin":1,"returnedByMe":1,"rejectedByAdmin":0,"approved":10,"awarded":4,"notAwarded":0,"totalValue":91338.25,"totalQuotationsValue":103060.08,"totalCustomers":110,"activeCustomers":108,"inactiveCustomers":2,"vatRegisteredCustomers":91,"nonVatRegisteredCustomers":19,"customersWithTrn":92,"isAllCompanies":false,"tabCounts":{"all":21,"pending":5,"ops_approved":1,"ops_rejected":1,"rejected":0,"approved":10,"awarded":4,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566248","duration":"131ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:49:54 [INFO]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566248 - 200 (180ms) {"method":"GET","url":"/api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"180ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566248 304 - - 180.702 ms
+2026-07-13 16:49:54 [INFO]: Fetched 20 ops quotations (page 1/2) {"totalCount":21,"page":1,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","duration":"184ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:49:54 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 - 200 (237ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"237ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 304 - - 237.138 ms
+2026-07-13 16:49:54 [INFO]: GET /api/customers/tax-treatments - 200 (174ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"174ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/customers/tax-treatments 304 - - 174.324 ms
+2026-07-13 16:49:54 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:49:54 [INFO]: GET /api/exchange-rates/rates - 200 (218ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"218ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/exchange-rates/rates 200 252 - 218.330 ms
+2026-07-13 16:49:54 [INFO]: GET /api/customers/tax-treatments - 200 (172ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"172ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/customers/tax-treatments 304 - - 173.257 ms
+2026-07-13 16:49:54 [INFO]: GET /api/companies - 200 (275ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"275ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/companies 304 - - 275.632 ms
+2026-07-13 16:49:54 [INFO]: Fetched 20 ops quotations (page 1/2) {"totalCount":21,"page":1,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","duration":"280ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:49:54 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc - 200 (372ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"372ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc 304 - - 372.855 ms
+2026-07-13 16:49:54 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (372ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"372ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 372.969 ms
+2026-07-13 16:49:54 [INFO]: GET /api/companies - 200 (213ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"213ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/companies 304 - - 213.133 ms
+2026-07-13 16:49:54 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (377ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"377ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 381.478 ms
+2026-07-13 16:49:54 [INFO]: GET /api/customers/gcc-countries - 200 (378ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"378ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/customers/gcc-countries 304 - - 379.226 ms
+2026-07-13 16:49:54 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:49:54 [INFO]: GET /api/exchange-rates/rates - 200 (240ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"240ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/exchange-rates/rates 200 252 - 240.440 ms
+2026-07-13 16:49:54 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566248 - 200 (300ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"300ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566248 304 - - 300.830 ms
+2026-07-13 16:49:54 [INFO]: GET /api/customers/currencies - 200 (147ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"147ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/customers/currencies 304 - - 147.660 ms
+2026-07-13 16:49:54 [HTTP]: OPTIONS /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.173 ms
+2026-07-13 16:49:54 [INFO]: Fetched 20 ops quotations (page 1/2) {"totalCount":21,"page":1,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","duration":"152ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:49:54 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 - 200 (187ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"187ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 304 - - 187.579 ms
+2026-07-13 16:49:54 [INFO]: User quotations stats fetched {"totalQuotations":2,"pending":0,"inReview":0,"returned":0,"approved":2,"rejected":0,"awarded":0,"notAwarded":0,"totalValue":2437.43,"awardedValue":0,"conversionRate":0,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":2,"pending":0,"ops_approved":0,"ops_rejected":0,"approved":2,"rejected":0,"awarded":0,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"130ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 16:49:54 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (163ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"163ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:54 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 304 - - 163.366 ms
+2026-07-13 16:49:54 [INFO]: Fetched 20 ops quotations (page 1/2) {"totalCount":21,"page":1,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","duration":"104ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:49:54 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 - 200 (137ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"137ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:49:54 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 304 - - 137.564 ms
+2026-07-13 16:49:59 [HTTP]: OPTIONS /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 204 0 - 0.919 ms
+2026-07-13 16:49:59 [HTTP]: OPTIONS /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 204 0 - 0.463 ms
+2026-07-13 16:49:59 [HTTP]: OPTIONS /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 204 0 - 0.437 ms
+2026-07-13 16:49:59 [INFO]: GET /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (194ms) {"method":"GET","url":"/api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"194ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:59 [HTTP]: GET /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 195.393 ms
+2026-07-13 16:49:59 [HTTP]: OPTIONS /api/customers?page=2&limit=50&companyId=69f05bd8116b41bfc6566246 204 0 - 0.311 ms
+2026-07-13 16:49:59 [INFO]: GET /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (179ms) {"method":"GET","url":"/api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"179ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:59 [HTTP]: GET /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 180.866 ms
+2026-07-13 16:49:59 [INFO]: GET /api/customers?page=2&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (176ms) {"method":"GET","url":"/api/customers?page=2&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"176ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:59 [HTTP]: GET /api/customers?page=2&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 177.038 ms
+2026-07-13 16:49:59 [HTTP]: OPTIONS /api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246 204 0 - 0.198 ms
+2026-07-13 16:49:59 [INFO]: GET /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (107ms) {"method":"GET","url":"/api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"107ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:49:59 [HTTP]: GET /api/customers?page=1&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 108.404 ms
+2026-07-13 16:50:00 [INFO]: GET /api/customers?page=2&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (170ms) {"method":"GET","url":"/api/customers?page=2&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"170ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:50:00 [HTTP]: GET /api/customers?page=2&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 171.152 ms
+2026-07-13 16:50:00 [INFO]: GET /api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (175ms) {"method":"GET","url":"/api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"175ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:50:00 [HTTP]: GET /api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 176.777 ms
+2026-07-13 16:50:00 [HTTP]: OPTIONS /api/customers?page=4&limit=50&companyId=69f05bd8116b41bfc6566246 204 0 - 0.152 ms
+2026-07-13 16:50:00 [INFO]: GET /api/customers?page=4&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (105ms) {"method":"GET","url":"/api/customers?page=4&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"105ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:50:00 [HTTP]: GET /api/customers?page=4&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 105.527 ms
+2026-07-13 16:50:00 [INFO]: GET /api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (172ms) {"method":"GET","url":"/api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"172ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:50:00 [HTTP]: GET /api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 173.226 ms
+2026-07-13 16:50:00 [INFO]: GET /api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246 - 200 (108ms) {"method":"GET","url":"/api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"108ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:50:00 [HTTP]: GET /api/customers?page=3&limit=50&companyId=69f05bd8116b41bfc6566246 304 - - 109.731 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/quotations/6a54c06b470a93236db43c58 204 0 - 11.363 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.544 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566248 204 0 - 0.418 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.468 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/companies 204 0 - 0.554 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.703 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.133 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.260 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/quotations/signed-urls/batch?expiresIn=3600 204 0 - 2.571 ms
+2026-07-13 16:52:12 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 204 0 - 0.151 ms
+2026-07-13 16:52:12 [INFO]: POST /api/quotations/signed-urls/batch?expiresIn=3600 - 200 (111ms) {"method":"POST","url":"/api/quotations/signed-urls/batch?expiresIn=3600","statusCode":200,"duration":"111ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:52:12 [HTTP]: POST /api/quotations/signed-urls/batch?expiresIn=3600 200 - - 113.519 ms
+2026-07-13 16:52:12 [INFO]: Admin fetched 20 quotations (page 1/2) {"totalCount":21,"page":1,"limit":20,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566248","search":""},"duration":"185ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:52:12 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 - 200 (227ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"227ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:52:12 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 304 - - 227.458 ms
+2026-07-13 16:53:07 [HTTP]: OPTIONS /api/quotations 204 0 - 2.181 ms
+2026-07-13 16:53:08 [INFO]: POST /api/quotations - 201 (320ms) {"method":"POST","url":"/api/quotations","statusCode":201,"duration":"320ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:53:08 [HTTP]: POST /api/quotations 201 - - 323.770 ms
+2026-07-13 16:53:08 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.872 ms
+2026-07-13 16:53:08 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (114ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"114ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:53:08 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 200 - - 115.901 ms
+2026-07-13 16:53:08 [HTTP]: OPTIONS /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.822 ms
+2026-07-13 16:53:08 [INFO]: User quotations stats fetched {"totalQuotations":3,"pending":1,"inReview":0,"returned":0,"approved":2,"rejected":0,"awarded":0,"notAwarded":0,"totalValue":2587.06,"awardedValue":0,"conversionRate":0,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":3,"pending":1,"ops_approved":0,"ops_rejected":0,"approved":2,"rejected":0,"awarded":0,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"141ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 16:53:08 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (185ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"185ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:53:08 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 200 382 - 185.534 ms
+2026-07-13 16:53:52 [WARN]: Unauthorized access attempt - No token provided {"ip":"192.168.1.16","path":"/","method":"GET"}
+2026-07-13 16:53:52 [ERROR]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 401 (5ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":401,"duration":"5ms"}
+2026-07-13 16:53:52 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 401 49 - 6.685 ms
+2026-07-13 16:53:52 [WARN]: Unauthorized access attempt - No token provided {"ip":"192.168.1.16","path":"/rates","method":"GET"}
+2026-07-13 16:53:52 [ERROR]: GET /api/exchange-rates/rates - 401 (1ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [HTTP]: GET /api/exchange-rates/rates 401 49 - 1.042 ms
+2026-07-13 16:53:52 [WARN]: Unauthorized access attempt - No token provided {"ip":"192.168.1.16","path":"/","method":"GET"}
+2026-07-13 16:53:52 [ERROR]: GET /api/companies - 401 (1ms) {"method":"GET","url":"/api/companies","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [HTTP]: GET /api/companies 401 49 - 1.163 ms
+2026-07-13 16:53:52 [WARN]: Unauthorized access attempt - No token provided {"ip":"192.168.1.16","path":"/currencies","method":"GET"}
+2026-07-13 16:53:52 [ERROR]: GET /api/customers/currencies - 401 (1ms) {"method":"GET","url":"/api/customers/currencies","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [HTTP]: GET /api/customers/currencies 401 49 - 0.910 ms
+2026-07-13 16:53:52 [WARN]: Unauthorized access attempt - No token provided {"ip":"192.168.1.16","path":"/supported","method":"GET"}
+2026-07-13 16:53:52 [ERROR]: GET /api/exchange-rates/supported - 401 (0ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":401,"duration":"0ms"}
+2026-07-13 16:53:52 [HTTP]: GET /api/exchange-rates/supported 401 49 - 0.798 ms
+2026-07-13 16:53:52 [WARN]: Unauthorized access attempt - No token provided {"ip":"192.168.1.16","path":"/gcc-countries","method":"GET"}
+2026-07-13 16:53:52 [ERROR]: GET /api/customers/gcc-countries - 401 (1ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [HTTP]: GET /api/customers/gcc-countries 401 49 - 0.710 ms
+2026-07-13 16:53:52 [WARN]: Unauthorized access attempt - No token provided {"ip":"192.168.1.16","path":"/tax-treatments","method":"GET"}
+2026-07-13 16:53:52 [ERROR]: GET /api/customers/tax-treatments - 401 (0ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":401,"duration":"0ms"}
+2026-07-13 16:53:52 [HTTP]: GET /api/customers/tax-treatments 401 49 - 0.791 ms
+2026-07-13 16:53:52 [WARN]: Unauthorized access attempt - No token provided {"ip":"192.168.1.16","path":"/my-quotations","method":"GET"}
+2026-07-13 16:53:52 [ERROR]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 401 (1ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 401 49 - 0.963 ms
+2026-07-13 16:54:02 [HTTP]: OPTIONS /api/auth/login 204 0 - 0.871 ms
+2026-07-13 16:54:02 [INFO]: User logged in: harshmamoriyajaipur@gmail.com (admin) {"userId":"6a4748c1ee78920a7917f11a","email":"harshmamoriyajaipur@gmail.com","role":"admin","ip":"192.168.1.16"}
+2026-07-13 16:54:02 [INFO]: POST /api/auth/login - 200 (199ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"199ms"}
+2026-07-13 16:54:02 [HTTP]: POST /api/auth/login 200 316 - 199.446 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/companies 204 0 - 0.232 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/customers 204 0 - 0.214 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/companies 204 0 - 0.194 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.179 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.185 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.172 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.187 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.166 ms
+2026-07-13 16:54:03 [INFO]: GET /api/exchange-rates/supported - 200 (51ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"51ms"}
+2026-07-13 16:54:03 [HTTP]: GET /api/exchange-rates/supported 200 777 - 51.291 ms
+2026-07-13 16:54:03 [INFO]: GET /api/customers/currencies - 200 (51ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"51ms"}
+2026-07-13 16:54:03 [HTTP]: GET /api/customers/currencies 304 - - 50.809 ms
+2026-07-13 16:54:03 [INFO]: GET /api/customers/gcc-countries - 200 (51ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"51ms"}
+2026-07-13 16:54:03 [HTTP]: GET /api/customers/gcc-countries 304 - - 50.814 ms
+2026-07-13 16:54:03 [INFO]: GET /api/companies - 200 (89ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"89ms"}
+2026-07-13 16:54:03 [HTTP]: GET /api/companies 304 - - 88.736 ms
+2026-07-13 16:54:03 [HTTP]: OPTIONS /api/exchange-rates/rates?base=AED 204 0 - 0.120 ms
+2026-07-13 16:54:03 [INFO]: GET /api/customers/tax-treatments - 200 (33ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"33ms"}
+2026-07-13 16:54:03 [HTTP]: GET /api/customers/tax-treatments 304 - - 32.968 ms
+2026-07-13 16:54:03 [INFO]: GET /api/customers - 200 (126ms) {"method":"GET","url":"/api/customers","statusCode":200,"duration":"126ms"}
+2026-07-13 16:54:03 [HTTP]: GET /api/customers 304 - - 127.503 ms
+2026-07-13 16:54:03 [INFO]: GET /api/companies - 200 (69ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"69ms"}
+2026-07-13 16:54:03 [HTTP]: GET /api/companies 304 - - 69.372 ms
+2026-07-13 16:54:04 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:54:04 [INFO]: GET /api/exchange-rates/rates?base=AED - 200 (934ms) {"method":"GET","url":"/api/exchange-rates/rates?base=AED","statusCode":200,"duration":"934ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/exchange-rates/rates?base=AED 200 252 - 933.865 ms
+2026-07-13 16:54:04 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:54:04 [INFO]: GET /api/exchange-rates/rates - 200 (1058ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"1058ms"}
+2026-07-13 16:54:04 [HTTP]: GET /api/exchange-rates/rates 200 252 - 1058.428 ms
+2026-07-13 16:54:04 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.497 ms
+2026-07-13 16:54:04 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.285 ms
+2026-07-13 16:54:04 [INFO]: GET /api/exchange-rates/supported - 200 (36ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"36ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/exchange-rates/supported 200 777 - 36.659 ms
+2026-07-13 16:54:04 [INFO]: GET /api/customers/gcc-countries - 200 (65ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"65ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/customers/gcc-countries 304 - - 65.302 ms
+2026-07-13 16:54:04 [INFO]: GET /api/customers/currencies - 200 (62ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"62ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/customers/currencies 304 - - 62.398 ms
+2026-07-13 16:54:04 [INFO]: GET /api/customers/tax-treatments - 200 (78ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"78ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/customers/tax-treatments 304 - - 79.079 ms
+2026-07-13 16:54:04 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (151ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"151ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 153.103 ms
+2026-07-13 16:54:04 [INFO]: Admin fetched 20 quotations (page 1/4) {"totalCount":71,"page":1,"limit":20,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566246","search":""},"duration":"227ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:54:04 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (266ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"266ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 200 - - 268.063 ms
+2026-07-13 16:54:04 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:54:04 [INFO]: GET /api/exchange-rates/rates - 200 (419ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"419ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/exchange-rates/rates 200 252 - 420.210 ms
+2026-07-13 16:54:04 [HTTP]: OPTIONS /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.317 ms
+2026-07-13 16:54:04 [HTTP]: OPTIONS /api/customers/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.210 ms
+2026-07-13 16:54:04 [HTTP]: OPTIONS /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.166 ms
+2026-07-13 16:54:04 [INFO]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566246 - 200 (100ms) {"method":"GET","url":"/api/customers/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"100ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566246 304 - - 100.332 ms
+2026-07-13 16:54:04 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 204 0 - 0.310 ms
+2026-07-13 16:54:04 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":71,"totalCustomers":181,"actionRequired":1,"totalRevenue":3404.44,"awardedValue":8171.28,"conversionRate":55.56,"companyId":"69f05bd8116b41bfc6566246","duration":"168ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:54:04 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (203ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"203ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 200 620 - 203.670 ms
+2026-07-13 16:54:04 [INFO]: Admin fetched 20 quotations (page 1/4) {"totalCount":71,"page":1,"limit":20,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566246","search":""},"duration":"111ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:54:04 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc - 200 (146ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"146ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:04 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 200 - - 147.186 ms
+2026-07-13 16:54:05 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":71,"totalCustomers":181,"actionRequired":1,"totalRevenue":3404.44,"awardedValue":8171.28,"conversionRate":55.56,"companyId":"69f05bd8116b41bfc6566246","duration":"197ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:54:05 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (234ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"234ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:05 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 304 - - 235.173 ms
+2026-07-13 16:54:05 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":71,"totalCustomers":181,"actionRequired":1,"totalRevenue":3404.44,"awardedValue":8171.28,"conversionRate":55.56,"companyId":"69f05bd8116b41bfc6566246","duration":"180ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:54:05 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (218ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"218ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:05 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 304 - - 219.385 ms
+2026-07-13 16:54:12 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.588 ms
+2026-07-13 16:54:12 [HTTP]: OPTIONS /api/companies 204 0 - 0.303 ms
+2026-07-13 16:54:12 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.295 ms
+2026-07-13 16:54:12 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.257 ms
+2026-07-13 16:54:12 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.217 ms
+2026-07-13 16:54:12 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.525 ms
+2026-07-13 16:54:12 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.136 ms
+2026-07-13 16:54:12 [INFO]: GET /api/exchange-rates/supported - 200 (33ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"33ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:12 [HTTP]: GET /api/exchange-rates/supported 200 777 - 33.027 ms
+2026-07-13 16:54:12 [INFO]: GET /api/customers/tax-treatments - 200 (60ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"60ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:12 [HTTP]: GET /api/customers/tax-treatments 304 - - 60.787 ms
+2026-07-13 16:54:12 [INFO]: GET /api/companies - 200 (67ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"67ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:12 [HTTP]: GET /api/companies 304 - - 67.949 ms
+2026-07-13 16:54:12 [INFO]: GET /api/customers/gcc-countries - 200 (64ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"64ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:12 [HTTP]: GET /api/customers/gcc-countries 304 - - 64.803 ms
+2026-07-13 16:54:12 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.211 ms
+2026-07-13 16:54:12 [INFO]: GET /api/customers/currencies - 200 (64ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"64ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:12 [HTTP]: GET /api/customers/currencies 304 - - 64.637 ms
+2026-07-13 16:54:12 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (135ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"135ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:12 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 136.163 ms
+2026-07-13 16:54:13 [INFO]: Admin fetched 20 quotations (page 1/4) {"totalCount":71,"page":1,"limit":20,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566246","search":""},"duration":"176ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:54:13 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (211ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"211ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:13 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 212.210 ms
+2026-07-13 16:54:13 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:54:13 [INFO]: GET /api/exchange-rates/rates - 200 (479ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"479ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:13 [HTTP]: GET /api/exchange-rates/rates 200 252 - 479.382 ms
+2026-07-13 16:54:13 [HTTP]: OPTIONS /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.901 ms
+2026-07-13 16:54:13 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":71,"totalCustomers":181,"actionRequired":1,"totalRevenue":3404.44,"awardedValue":8171.28,"conversionRate":55.56,"companyId":"69f05bd8116b41bfc6566246","duration":"170ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:54:13 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (211ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"211ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:13 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 304 - - 211.304 ms
+2026-07-13 16:54:17 [HTTP]: OPTIONS /api/auth/users 204 0 - 0.979 ms
+2026-07-13 16:54:17 [HTTP]: OPTIONS /api/auth/users 204 0 - 0.322 ms
+2026-07-13 16:54:17 [INFO]: GET /api/auth/users - 200 (81ms) {"method":"GET","url":"/api/auth/users","statusCode":200,"duration":"81ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:17 [HTTP]: GET /api/auth/users 200 - - 82.302 ms
+2026-07-13 16:54:17 [INFO]: GET /api/auth/users - 200 (72ms) {"method":"GET","url":"/api/auth/users","statusCode":200,"duration":"72ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:17 [HTTP]: GET /api/auth/users 304 - - 73.613 ms
+2026-07-13 16:54:35 [HTTP]: OPTIONS /api/auth/login 204 0 - 1.984 ms
+2026-07-13 16:54:35 [INFO]: User logged in: pradeepranva419@gmail.com (ops_manager) {"userId":"6a474917ee78920a7917f120","email":"pradeepranva419@gmail.com","role":"ops_manager","ip":"192.168.1.16"}
+2026-07-13 16:54:35 [INFO]: POST /api/auth/login - 200 (184ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"184ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:35 [HTTP]: POST /api/auth/login 200 310 - 184.849 ms
+2026-07-13 16:54:35 [HTTP]: OPTIONS /api/companies 204 0 - 0.190 ms
+2026-07-13 16:54:36 [INFO]: GET /api/companies - 200 (70ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"70ms"}
+2026-07-13 16:54:36 [HTTP]: GET /api/companies 304 - - 69.659 ms
+2026-07-13 16:54:36 [HTTP]: OPTIONS /api/exchange-rates/rates?base=AED 204 0 - 0.330 ms
+2026-07-13 16:54:36 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:54:36 [INFO]: GET /api/exchange-rates/rates?base=AED - 200 (817ms) {"method":"GET","url":"/api/exchange-rates/rates?base=AED","statusCode":200,"duration":"817ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:36 [HTTP]: GET /api/exchange-rates/rates?base=AED 200 252 - 817.586 ms
+2026-07-13 16:54:36 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.329 ms
+2026-07-13 16:54:36 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.234 ms
+2026-07-13 16:54:36 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.153 ms
+2026-07-13 16:54:36 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.156 ms
+2026-07-13 16:54:36 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.136 ms
+2026-07-13 16:54:36 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.130 ms
+2026-07-13 16:54:37 [INFO]: GET /api/exchange-rates/supported - 200 (34ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"34ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/exchange-rates/supported 200 777 - 34.429 ms
+2026-07-13 16:54:37 [INFO]: GET /api/customers/gcc-countries - 200 (63ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"63ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/customers/gcc-countries 304 - - 63.154 ms
+2026-07-13 16:54:37 [INFO]: GET /api/customers/currencies - 200 (61ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"61ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/customers/currencies 304 - - 60.743 ms
+2026-07-13 16:54:37 [INFO]: GET /api/customers/tax-treatments - 200 (62ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"62ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/customers/tax-treatments 304 - - 62.571 ms
+2026-07-13 16:54:37 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (136ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"136ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 136.629 ms
+2026-07-13 16:54:37 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:54:37 [INFO]: GET /api/exchange-rates/rates - 200 (412ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"412ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/exchange-rates/rates 200 252 - 412.393 ms
+2026-07-13 16:54:37 [HTTP]: OPTIONS /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.672 ms
+2026-07-13 16:54:37 [HTTP]: OPTIONS /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.313 ms
+2026-07-13 16:54:37 [HTTP]: OPTIONS /api/customers/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.210 ms
+2026-07-13 16:54:37 [HTTP]: OPTIONS /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.189 ms
+2026-07-13 16:54:37 [INFO]: Ops dashboard stats fetched successfully {"totalQuotations":71,"pendingReview":41,"awaitingAdmin":1,"returnedByMe":1,"rejectedByAdmin":1,"approved":10,"awarded":15,"notAwarded":2,"totalValue":8171.28,"totalQuotationsValue":22494.82,"totalCustomers":181,"activeCustomers":172,"inactiveCustomers":9,"vatRegisteredCustomers":121,"nonVatRegisteredCustomers":60,"customersWithTrn":123,"isAllCompanies":false,"tabCounts":{"all":71,"pending":41,"ops_approved":1,"ops_rejected":1,"rejected":1,"approved":10,"awarded":15,"not_awarded":2},"companyId":"69f05bd8116b41bfc6566246","duration":"35ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:37 [INFO]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (72ms) {"method":"GET","url":"/api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"72ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 200 513 - 72.648 ms
+2026-07-13 16:54:37 [INFO]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566246 - 200 (99ms) {"method":"GET","url":"/api/customers/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"99ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566246 304 - - 99.323 ms
+2026-07-13 16:54:37 [INFO]: Fetched 20 ops quotations (page 1/4) {"totalCount":71,"page":1,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","duration":"135ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:37 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (171ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"171ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [INFO]: Ops dashboard stats fetched successfully {"totalQuotations":71,"pendingReview":41,"awaitingAdmin":1,"returnedByMe":1,"rejectedByAdmin":1,"approved":10,"awarded":15,"notAwarded":2,"totalValue":8171.28,"totalQuotationsValue":22494.82,"totalCustomers":181,"activeCustomers":172,"inactiveCustomers":9,"vatRegisteredCustomers":121,"nonVatRegisteredCustomers":60,"customersWithTrn":123,"isAllCompanies":false,"tabCounts":{"all":71,"pending":41,"ops_approved":1,"ops_rejected":1,"rejected":1,"approved":10,"awarded":15,"not_awarded":2},"companyId":"69f05bd8116b41bfc6566246","duration":"38ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:37 [INFO]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (81ms) {"method":"GET","url":"/api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"81ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 304 - - 81.812 ms
+2026-07-13 16:54:37 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 200 - - 172.284 ms
+2026-07-13 16:54:37 [HTTP]: OPTIONS /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 204 0 - 0.318 ms
+2026-07-13 16:54:37 [INFO]: Ops dashboard stats fetched successfully {"totalQuotations":71,"pendingReview":41,"awaitingAdmin":1,"returnedByMe":1,"rejectedByAdmin":1,"approved":10,"awarded":15,"notAwarded":2,"totalValue":8171.28,"totalQuotationsValue":22494.82,"totalCustomers":181,"activeCustomers":172,"inactiveCustomers":9,"vatRegisteredCustomers":121,"nonVatRegisteredCustomers":60,"customersWithTrn":123,"isAllCompanies":false,"tabCounts":{"all":71,"pending":41,"ops_approved":1,"ops_rejected":1,"rejected":1,"approved":10,"awarded":15,"not_awarded":2},"companyId":"69f05bd8116b41bfc6566246","duration":"37ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:37 [INFO]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (74ms) {"method":"GET","url":"/api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"74ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 304 - - 74.437 ms
+2026-07-13 16:54:37 [INFO]: Ops dashboard stats fetched successfully {"totalQuotations":71,"pendingReview":41,"awaitingAdmin":1,"returnedByMe":1,"rejectedByAdmin":1,"approved":10,"awarded":15,"notAwarded":2,"totalValue":8171.28,"totalQuotationsValue":22494.82,"totalCustomers":181,"activeCustomers":172,"inactiveCustomers":9,"vatRegisteredCustomers":121,"nonVatRegisteredCustomers":60,"customersWithTrn":123,"isAllCompanies":false,"tabCounts":{"all":71,"pending":41,"ops_approved":1,"ops_rejected":1,"rejected":1,"approved":10,"awarded":15,"not_awarded":2},"companyId":"69f05bd8116b41bfc6566246","duration":"40ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:37 [INFO]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (76ms) {"method":"GET","url":"/api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"76ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 304 - - 77.417 ms
+2026-07-13 16:54:37 [INFO]: Fetched 20 ops quotations (page 1/4) {"totalCount":71,"page":1,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","duration":"136ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:37 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc - 200 (171ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"171ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:37 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 200 - - 171.229 ms
+2026-07-13 16:54:49 [HTTP]: OPTIONS /api/admin/quotations/6a54ca9bc6581bd246209042/ops-approve 204 0 - 0.266 ms
+2026-07-13 16:54:49 [INFO]: [Email] Dispatching {"to":["admin@test.com","harshmamoriyajaipur@gmail.com"],"subject":"[Action Required] Quotation MRME-1783941701285-366 Approved by Ops — Awaiting Your Review"}
+2026-07-13 16:54:49 [INFO]: Ops Approve Quotation executed {"operation":"Ops Approve Quotation","data":{"quotationId":"6a54ca9bc6581bd246209042","quotationNumber":"MRME-1783941701285-366","oldStatus":"pending","newStatus":"ops_approved"},"userId":"6a474917ee78920a7917f120","companyId":"69f05bd8116b41bfc6566246","ip":"192.168.1.16"}
+2026-07-13 16:54:49 [INFO]: Quotation MRME-1783941701285-366 approved by ops manager {"quotationId":"6a54ca9bc6581bd246209042","quotationNumber":"MRME-1783941701285-366","userId":"6a474917ee78920a7917f120","userName":"pradeep","duration":"223ms"}
+2026-07-13 16:54:49 [INFO]: PUT /api/admin/quotations/6a54ca9bc6581bd246209042/ops-approve - 200 (260ms) {"method":"PUT","url":"/api/admin/quotations/6a54ca9bc6581bd246209042/ops-approve","statusCode":200,"duration":"260ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:49 [HTTP]: PUT /api/admin/quotations/6a54ca9bc6581bd246209042/ops-approve 200 - - 261.159 ms
+2026-07-13 16:54:49 [HTTP]: OPTIONS /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.392 ms
+2026-07-13 16:54:49 [INFO]: Fetched 20 ops quotations (page 1/4) {"totalCount":71,"page":1,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","duration":"141ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:49 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (179ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"179ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:49 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 200 - - 179.492 ms
+2026-07-13 16:54:49 [HTTP]: OPTIONS /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 204 0 - 0.341 ms
+2026-07-13 16:54:49 [HTTP]: OPTIONS /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.341 ms
+2026-07-13 16:54:49 [INFO]: Ops dashboard stats fetched successfully {"totalQuotations":71,"pendingReview":40,"awaitingAdmin":2,"returnedByMe":1,"rejectedByAdmin":1,"approved":10,"awarded":15,"notAwarded":2,"totalValue":8171.28,"totalQuotationsValue":22494.82,"totalCustomers":181,"activeCustomers":172,"inactiveCustomers":9,"vatRegisteredCustomers":121,"nonVatRegisteredCustomers":60,"customersWithTrn":123,"isAllCompanies":false,"tabCounts":{"all":71,"pending":40,"ops_approved":2,"ops_rejected":1,"rejected":1,"approved":10,"awarded":15,"not_awarded":2},"companyId":"69f05bd8116b41bfc6566246","duration":"34ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:49 [INFO]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (69ms) {"method":"GET","url":"/api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:49 [HTTP]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566246 200 513 - 69.683 ms
+2026-07-13 16:54:49 [INFO]: Fetched 20 ops quotations (page 1/4) {"totalCount":71,"page":1,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","duration":"149ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:54:49 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc - 200 (192ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"192ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:54:49 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 200 - - 192.947 ms
+2026-07-13 16:54:50 [INFO]: [Email] Sent successfully {"to":["admin@test.com","harshmamoriyajaipur@gmail.com"],"subject":"[Action Required] Quotation MRME-1783941701285-366 Approved by Ops — Awaiting Your Review","attempt":1}
+2026-07-13 16:55:49 [HTTP]: OPTIONS /api/auth/login 204 0 - 1.722 ms
+2026-07-13 16:55:49 [INFO]: User logged in: harshmamoriyajaipur@gmail.com (admin) {"userId":"6a4748c1ee78920a7917f11a","email":"harshmamoriyajaipur@gmail.com","role":"admin","ip":"192.168.1.16"}
+2026-07-13 16:55:49 [INFO]: POST /api/auth/login - 200 (192ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"192ms"}
+2026-07-13 16:55:49 [HTTP]: POST /api/auth/login 200 316 - 191.955 ms
+2026-07-13 16:55:50 [HTTP]: OPTIONS /api/companies 204 0 - 0.250 ms
+2026-07-13 16:55:50 [INFO]: GET /api/companies - 200 (76ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"76ms"}
+2026-07-13 16:55:50 [HTTP]: GET /api/companies 304 - - 77.077 ms
+2026-07-13 16:55:50 [HTTP]: OPTIONS /api/exchange-rates/rates?base=AED 204 0 - 0.794 ms
+2026-07-13 16:55:50 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:55:50 [INFO]: GET /api/exchange-rates/rates?base=AED - 200 (589ms) {"method":"GET","url":"/api/exchange-rates/rates?base=AED","statusCode":200,"duration":"589ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:50 [HTTP]: GET /api/exchange-rates/rates?base=AED 200 252 - 590.235 ms
+2026-07-13 16:55:50 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.584 ms
+2026-07-13 16:55:50 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.750 ms
+2026-07-13 16:55:50 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.257 ms
+2026-07-13 16:55:50 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.754 ms
+2026-07-13 16:55:50 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.261 ms
+2026-07-13 16:55:50 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.240 ms
+2026-07-13 16:55:50 [INFO]: GET /api/exchange-rates/supported - 200 (34ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"34ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:50 [HTTP]: GET /api/exchange-rates/supported 200 777 - 34.947 ms
+2026-07-13 16:55:51 [INFO]: GET /api/customers/tax-treatments - 200 (62ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"62ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/customers/tax-treatments 304 - - 62.829 ms
+2026-07-13 16:55:51 [INFO]: GET /api/customers/gcc-countries - 200 (67ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"67ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/customers/gcc-countries 304 - - 67.282 ms
+2026-07-13 16:55:51 [INFO]: GET /api/customers/currencies - 200 (67ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"67ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/customers/currencies 304 - - 67.250 ms
+2026-07-13 16:55:51 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:55:51 [INFO]: GET /api/exchange-rates/rates - 200 (98ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"98ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/exchange-rates/rates 200 252 - 98.009 ms
+2026-07-13 16:55:51 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (145ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"145ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 145.604 ms
+2026-07-13 16:55:51 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.132 ms
+2026-07-13 16:55:51 [HTTP]: OPTIONS /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.076 ms
+2026-07-13 16:55:51 [HTTP]: OPTIONS /api/customers/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.070 ms
+2026-07-13 16:55:51 [HTTP]: OPTIONS /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.064 ms
+2026-07-13 16:55:51 [INFO]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566246 - 200 (101ms) {"method":"GET","url":"/api/customers/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"101ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566246 304 - - 100.891 ms
+2026-07-13 16:55:51 [INFO]: Admin fetched 20 quotations (page 1/4) {"totalCount":71,"page":1,"limit":20,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566246","search":""},"duration":"139ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:55:51 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (173ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"173ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 200 - - 174.869 ms
+2026-07-13 16:55:51 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":71,"totalCustomers":181,"actionRequired":2,"totalRevenue":3404.44,"awardedValue":8171.28,"conversionRate":55.56,"companyId":"69f05bd8116b41bfc6566246","duration":"169ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:55:51 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (201ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"201ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 200 620 - 201.556 ms
+2026-07-13 16:55:51 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":71,"totalCustomers":181,"actionRequired":2,"totalRevenue":3404.44,"awardedValue":8171.28,"conversionRate":55.56,"companyId":"69f05bd8116b41bfc6566246","duration":"187ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:55:51 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (233ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"233ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 304 - - 233.822 ms
+2026-07-13 16:55:51 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 204 0 - 0.519 ms
+2026-07-13 16:55:51 [INFO]: Admin fetched 20 quotations (page 1/4) {"totalCount":71,"page":1,"limit":20,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566246","search":""},"duration":"181ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:55:51 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc - 200 (223ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"223ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:51 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 200 - - 224.097 ms
+2026-07-13 16:55:57 [HTTP]: OPTIONS /api/admin/quotations/6a54ca9bc6581bd246209042/approve 204 0 - 0.824 ms
+2026-07-13 16:55:57 [INFO]: [Email] approve check — createdBy: {
+  _id: new ObjectId("6a474963ee78920a7917f126"),
+  name: 'Harsh user',
+  email: 'harshmamoriya.a@gmail.com',
+  role: 'user'
+}, approver: 6a4748c1ee78920a7917f11a, isSelf: false
+2026-07-13 16:55:57 [INFO]: [Email] Dispatching {"to":["harshmamoriya.a@gmail.com"],"subject":"✅ Quotation MRME-1783941701285-366 Has Been Approved"}
+2026-07-13 16:55:58 [INFO]: Admin Approve Quotation executed {"operation":"Admin Approve Quotation","data":{"quotationId":"6a54ca9bc6581bd246209042","quotationNumber":"MRME-1783941701285-366","oldStatus":"ops_approved","newStatus":"approved"},"userId":"6a4748c1ee78920a7917f11a","companyId":"69f05bd8116b41bfc6566246","ip":"192.168.1.16"}
+2026-07-13 16:55:58 [INFO]: Quotation MRME-1783941701285-366 approved by admin {"quotationId":"6a54ca9bc6581bd246209042","quotationNumber":"MRME-1783941701285-366","adminId":"6a4748c1ee78920a7917f11a","adminName":"Harsh Mamoriya","duration":"197ms"}
+2026-07-13 16:55:58 [INFO]: PUT /api/admin/quotations/6a54ca9bc6581bd246209042/approve - 200 (243ms) {"method":"PUT","url":"/api/admin/quotations/6a54ca9bc6581bd246209042/approve","statusCode":200,"duration":"243ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:58 [HTTP]: PUT /api/admin/quotations/6a54ca9bc6581bd246209042/approve 200 - - 243.417 ms
+2026-07-13 16:55:58 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 1.212 ms
+2026-07-13 16:55:58 [INFO]: Admin fetched 20 quotations (page 1/4) {"totalCount":71,"page":1,"limit":20,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566246","search":""},"duration":"194ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:55:58 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (235ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"235ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:58 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 200 - - 236.183 ms
+2026-07-13 16:55:58 [HTTP]: OPTIONS /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 204 0 - 0.731 ms
+2026-07-13 16:55:58 [INFO]: [Email] Sent successfully {"to":["harshmamoriya.a@gmail.com"],"subject":"✅ Quotation MRME-1783941701285-366 Has Been Approved","attempt":1}
+2026-07-13 16:55:58 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":71,"totalCustomers":181,"actionRequired":1,"totalRevenue":3554.0699999999997,"awardedValue":8171.28,"conversionRate":53.57,"companyId":"69f05bd8116b41bfc6566246","duration":"187ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:55:58 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (230ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"230ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:58 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 200 631 - 231.075 ms
+2026-07-13 16:55:58 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 204 0 - 0.331 ms
+2026-07-13 16:55:59 [INFO]: Admin fetched 20 quotations (page 1/4) {"totalCount":71,"page":1,"limit":20,"totalPages":4,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566246","search":""},"duration":"144ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:55:59 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc - 200 (181ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"181ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:59 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246&sortBy=createdAt&sortDir=desc 200 - - 180.886 ms
+2026-07-13 16:55:59 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":71,"totalCustomers":181,"actionRequired":1,"totalRevenue":3554.0699999999997,"awardedValue":8171.28,"conversionRate":53.57,"companyId":"69f05bd8116b41bfc6566246","duration":"186ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 16:55:59 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 - 200 (222ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"222ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:55:59 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566246 304 - - 222.741 ms
+2026-07-13 16:56:20 [HTTP]: OPTIONS /api/auth/login 204 0 - 0.709 ms
+2026-07-13 16:56:20 [INFO]: User logged in: harshmamoriya.a@gmail.com (user) {"userId":"6a474963ee78920a7917f126","email":"harshmamoriya.a@gmail.com","role":"user","ip":"192.168.1.16"}
+2026-07-13 16:56:20 [INFO]: POST /api/auth/login - 200 (183ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"183ms"}
+2026-07-13 16:56:20 [HTTP]: POST /api/auth/login 200 307 - 183.003 ms
+2026-07-13 16:56:20 [HTTP]: OPTIONS /api/companies 204 0 - 0.234 ms
+2026-07-13 16:56:20 [INFO]: GET /api/companies - 200 (73ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"73ms"}
+2026-07-13 16:56:20 [HTTP]: GET /api/companies 304 - - 74.163 ms
+2026-07-13 16:56:20 [HTTP]: OPTIONS /api/exchange-rates/rates?base=AED 204 0 - 0.622 ms
+2026-07-13 16:56:21 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:56:21 [INFO]: GET /api/exchange-rates/rates?base=AED - 200 (211ms) {"method":"GET","url":"/api/exchange-rates/rates?base=AED","statusCode":200,"duration":"211ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/exchange-rates/rates?base=AED 200 252 - 211.113 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.856 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.332 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.201 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.184 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.168 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.161 ms
+2026-07-13 16:56:21 [INFO]: GET /api/exchange-rates/supported - 200 (35ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"35ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/exchange-rates/supported 200 777 - 34.897 ms
+2026-07-13 16:56:21 [INFO]: GET /api/customers/gcc-countries - 200 (69ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/customers/gcc-countries 304 - - 69.097 ms
+2026-07-13 16:56:21 [INFO]: GET /api/customers/tax-treatments - 200 (67ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"67ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/customers/tax-treatments 304 - - 67.541 ms
+2026-07-13 16:56:21 [INFO]: GET /api/customers/currencies - 200 (69ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/customers/currencies 304 - - 69.821 ms
+2026-07-13 16:56:21 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:56:21 [INFO]: GET /api/exchange-rates/rates - 200 (98ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"98ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/exchange-rates/rates 200 252 - 98.378 ms
+2026-07-13 16:56:21 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (157ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"157ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 157.843 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.549 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.254 ms
+2026-07-13 16:56:21 [HTTP]: OPTIONS /api/customers/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.360 ms
+2026-07-13 16:56:21 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (108ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"108ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [INFO]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566246 - 200 (108ms) {"method":"GET","url":"/api/customers/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"108ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566246 304 - - 108.263 ms
+2026-07-13 16:56:21 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 200 - - 109.475 ms
+2026-07-13 16:56:21 [INFO]: User quotations stats fetched {"totalQuotations":3,"pending":0,"inReview":0,"returned":0,"approved":3,"rejected":0,"awarded":0,"notAwarded":0,"totalValue":2587.06,"awardedValue":0,"conversionRate":0,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":3,"pending":0,"ops_approved":0,"ops_rejected":0,"approved":3,"rejected":0,"awarded":0,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"144ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 16:56:21 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (180ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"180ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:21 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 200 382 - 181.107 ms
+2026-07-13 16:56:27 [HTTP]: OPTIONS /api/quotations/6a54ca9bc6581bd246209042/award 204 0 - 0.496 ms
+2026-07-13 16:56:29 [INFO]: Zoho estimate created successfully {"estimateId":"5723933000010332001","estimateNumber":"QT-000060","customerId":"5723933000003013001","lineItemsCount":1}
+2026-07-13 16:56:29 [INFO]: [Email] Dispatching {"to":["admin@test.com","harshmamoriyajaipur@gmail.com","manager@test.com","pradeepranva419@gmail.com"],"subject":"🏆 Quotation MRME-1783941701285-366 Has Been Awarded!"}
+2026-07-13 16:56:29 [INFO]: PATCH /api/quotations/6a54ca9bc6581bd246209042/award - 200 (1694ms) {"method":"PATCH","url":"/api/quotations/6a54ca9bc6581bd246209042/award","statusCode":200,"duration":"1694ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:29 [HTTP]: PATCH /api/quotations/6a54ca9bc6581bd246209042/award 200 - - 1695.317 ms
+2026-07-13 16:56:29 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.436 ms
+2026-07-13 16:56:29 [HTTP]: OPTIONS /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.463 ms
+2026-07-13 16:56:29 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (115ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"115ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:29 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 200 - - 115.563 ms
+2026-07-13 16:56:29 [INFO]: User quotations stats fetched {"totalQuotations":3,"pending":0,"inReview":0,"returned":0,"approved":2,"rejected":0,"awarded":1,"notAwarded":0,"totalValue":2587.06,"awardedValue":149.63,"conversionRate":33.3,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":3,"pending":0,"ops_approved":0,"ops_rejected":0,"approved":2,"rejected":0,"awarded":1,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"138ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 16:56:29 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (171ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"171ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:56:29 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 200 390 - 172.339 ms
+2026-07-13 16:56:29 [INFO]: [Email] Sent successfully {"to":["admin@test.com","harshmamoriyajaipur@gmail.com","manager@test.com","pradeepranva419@gmail.com"],"subject":"🏆 Quotation MRME-1783941701285-366 Has Been Awarded!","attempt":1}
+2026-07-13 16:57:53 [HTTP]: OPTIONS /api/quotations/6a54ca9bc6581bd246209042 204 0 - 2.301 ms
+2026-07-13 16:57:53 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.292 ms
+2026-07-13 16:57:53 [HTTP]: OPTIONS /api/companies 204 0 - 0.238 ms
+2026-07-13 16:57:53 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.224 ms
+2026-07-13 16:57:53 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.196 ms
+2026-07-13 16:57:53 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.185 ms
+2026-07-13 16:57:53 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.452 ms
+2026-07-13 16:57:53 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.367 ms
+2026-07-13 16:57:53 [INFO]: GET /api/exchange-rates/supported - 200 (32ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"32ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:53 [HTTP]: GET /api/exchange-rates/supported 200 777 - 33.126 ms
+2026-07-13 16:57:53 [INFO]: GET /api/customers/gcc-countries - 200 (72ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"72ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:53 [HTTP]: GET /api/customers/gcc-countries 304 - - 71.900 ms
+2026-07-13 16:57:53 [INFO]: GET /api/companies - 200 (76ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"76ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:53 [HTTP]: GET /api/companies 304 - - 76.429 ms
+2026-07-13 16:57:53 [INFO]: GET /api/quotations/6a54ca9bc6581bd246209042 - 200 (109ms) {"method":"GET","url":"/api/quotations/6a54ca9bc6581bd246209042","statusCode":200,"duration":"109ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:53 [HTTP]: GET /api/quotations/6a54ca9bc6581bd246209042 200 - - 109.155 ms
+2026-07-13 16:57:53 [INFO]: GET /api/customers/tax-treatments - 200 (68ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"68ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:53 [HTTP]: GET /api/customers/tax-treatments 304 - - 68.190 ms
+2026-07-13 16:57:53 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (138ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"138ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:53 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 138.743 ms
+2026-07-13 16:57:53 [INFO]: GET /api/customers/currencies - 200 (67ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"67ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:53 [HTTP]: GET /api/customers/currencies 304 - - 67.350 ms
+2026-07-13 16:57:54 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:57:54 [INFO]: GET /api/exchange-rates/rates - 200 (1019ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"1019ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:54 [HTTP]: GET /api/exchange-rates/rates 200 252 - 1019.498 ms
+2026-07-13 16:57:54 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.181 ms
+2026-07-13 16:57:54 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (108ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"108ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 16:57:54 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 108.911 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 204 0 - 1.236 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.125 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc 204 0 - 0.137 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.091 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566248 204 0 - 0.087 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.113 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.082 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566248 204 0 - 0.086 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/companies 204 0 - 0.074 ms
+2026-07-13 16:59:48 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.094 ms
+2026-07-13 16:59:48 [INFO]: GET /api/exchange-rates/supported - 200 (102ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"102ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:48 [HTTP]: GET /api/exchange-rates/supported 200 777 - 102.451 ms
+2026-07-13 16:59:48 [INFO]: GET /api/customers/gcc-countries - 200 (237ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"237ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:48 [HTTP]: GET /api/customers/gcc-countries 304 - - 237.525 ms
+2026-07-13 16:59:48 [INFO]: GET /api/customers/currencies - 200 (238ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"238ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:48 [HTTP]: GET /api/customers/currencies 304 - - 238.913 ms
+2026-07-13 16:59:48 [INFO]: Ops dashboard stats fetched successfully {"totalQuotations":21,"pendingReview":5,"awaitingAdmin":1,"returnedByMe":1,"rejectedByAdmin":0,"approved":10,"awarded":4,"notAwarded":0,"totalValue":91338.25,"totalQuotationsValue":103060.08,"totalCustomers":110,"activeCustomers":108,"inactiveCustomers":2,"vatRegisteredCustomers":91,"nonVatRegisteredCustomers":19,"customersWithTrn":92,"isAllCompanies":false,"tabCounts":{"all":21,"pending":5,"ops_approved":1,"ops_rejected":1,"rejected":0,"approved":10,"awarded":4,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566248","duration":"175ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:59:48 [INFO]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566248 - 200 (270ms) {"method":"GET","url":"/api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"270ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:48 [HTTP]: GET /api/admin/ops-dashboard?companyId=69f05bd8116b41bfc6566248 304 - - 270.005 ms
+2026-07-13 16:59:49 [INFO]: GET /api/customers/tax-treatments - 200 (349ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"349ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:49 [HTTP]: GET /api/customers/tax-treatments 304 - - 349.284 ms
+2026-07-13 16:59:49 [INFO]: GET /api/companies - 200 (209ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"209ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:49 [HTTP]: GET /api/companies 304 - - 209.067 ms
+2026-07-13 16:59:49 [INFO]: Fetched 20 ops quotations (page 1/2) {"totalCount":21,"page":1,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","duration":"534ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:59:49 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc - 200 (626ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"626ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:49 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc 304 - - 626.051 ms
+2026-07-13 16:59:49 [INFO]: Fetched 20 ops quotations (page 1/2) {"totalCount":21,"page":1,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","duration":"672ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:59:49 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 - 200 (767ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"767ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:49 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 304 - - 766.730 ms
+2026-07-13 16:59:49 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566248 - 200 (554ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"554ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:49 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566248 304 - - 554.637 ms
+2026-07-13 16:59:49 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 16:59:49 [INFO]: GET /api/exchange-rates/rates - 200 (844ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"844ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:49 [HTTP]: GET /api/exchange-rates/rates 200 252 - 843.712 ms
+2026-07-13 16:59:50 [INFO]: Fetched 20 ops quotations (page 1/2) {"totalCount":21,"page":1,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","duration":"360ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:59:50 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 - 200 (448ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"448ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:50 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 304 - - 448.040 ms
+2026-07-13 16:59:50 [INFO]: Fetched 20 ops quotations (page 1/2) {"totalCount":21,"page":1,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","duration":"148ms","userId":"6a474917ee78920a7917f120"}
+2026-07-13 16:59:50 [INFO]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 - 200 (189ms) {"method":"GET","url":"/api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"189ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 16:59:50 [HTTP]: GET /api/admin/quotations/ops-all?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 304 - - 189.083 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 1.650 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/companies 204 0 - 0.282 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.204 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.179 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.399 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.297 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.432 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.247 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/companies 204 0 - 0.219 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.239 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.273 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.224 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.163 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.146 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.159 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.237 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/companies 204 0 - 0.164 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.161 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.192 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.204 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.266 ms
+2026-07-13 17:01:51 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.206 ms
+2026-07-13 17:01:51 [INFO]: GET /api/customers/gcc-countries - 200 (276ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"276ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/customers/gcc-countries 304 - - 277.452 ms
+2026-07-13 17:01:51 [INFO]: GET /api/exchange-rates/supported - 200 (314ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"314ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/exchange-rates/supported 200 777 - 315.113 ms
+2026-07-13 17:01:51 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (424ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"424ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 423.774 ms
+2026-07-13 17:01:51 [INFO]: GET /api/companies - 200 (434ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"434ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/companies 304 - - 435.052 ms
+2026-07-13 17:01:51 [INFO]: GET /api/customers/currencies - 200 (87ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"87ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/customers/currencies 304 - - 87.758 ms
+2026-07-13 17:01:51 [INFO]: GET /api/customers/tax-treatments - 200 (420ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"420ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/customers/tax-treatments 304 - - 420.491 ms
+2026-07-13 17:01:51 [INFO]: GET /api/exchange-rates/supported - 200 (36ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"36ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/exchange-rates/supported 200 777 - 36.630 ms
+2026-07-13 17:01:51 [INFO]: GET /api/customers/gcc-countries - 200 (71ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"71ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/customers/gcc-countries 304 - - 71.326 ms
+2026-07-13 17:01:51 [INFO]: GET /api/companies - 200 (85ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"85ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/companies 304 - - 85.122 ms
+2026-07-13 17:01:51 [INFO]: GET /api/customers/currencies - 200 (76ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"76ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/customers/currencies 304 - - 76.445 ms
+2026-07-13 17:01:51 [INFO]: GET /api/customers/tax-treatments - 200 (78ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"78ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/customers/tax-treatments 304 - - 78.173 ms
+2026-07-13 17:01:51 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (162ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"162ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 162.460 ms
+2026-07-13 17:01:51 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (241ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"241ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:51 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 240.629 ms
+2026-07-13 17:01:52 [INFO]: GET /api/exchange-rates/supported - 200 (45ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"45ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/exchange-rates/supported 200 777 - 46.067 ms
+2026-07-13 17:01:52 [INFO]: GET /api/customers/gcc-countries - 200 (74ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"74ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/customers/gcc-countries 304 - - 74.658 ms
+2026-07-13 17:01:52 [INFO]: GET /api/customers/currencies - 200 (79ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"79ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/customers/currencies 304 - - 79.007 ms
+2026-07-13 17:01:52 [INFO]: GET /api/customers/tax-treatments - 200 (79ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"79ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/customers/tax-treatments 304 - - 78.683 ms
+2026-07-13 17:01:52 [INFO]: GET /api/companies - 200 (82ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"82ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/companies 304 - - 81.724 ms
+2026-07-13 17:01:52 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 17:01:52 [INFO]: GET /api/exchange-rates/rates - 200 (741ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"741ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/exchange-rates/rates 200 252 - 741.364 ms
+2026-07-13 17:01:52 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (152ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"152ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 154.005 ms
+2026-07-13 17:01:52 [HTTP]: OPTIONS /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.397 ms
+2026-07-13 17:01:52 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (233ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"233ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 233.756 ms
+2026-07-13 17:01:52 [INFO]: User quotations stats fetched {"totalQuotations":3,"pending":0,"inReview":0,"returned":0,"approved":2,"rejected":0,"awarded":1,"notAwarded":0,"totalValue":2587.06,"awardedValue":149.63,"conversionRate":33.3,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":3,"pending":0,"ops_approved":0,"ops_rejected":0,"approved":2,"rejected":0,"awarded":1,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"149ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 17:01:52 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (186ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"186ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 304 - - 187.260 ms
+2026-07-13 17:01:52 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 17:01:52 [INFO]: GET /api/exchange-rates/rates - 200 (293ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"293ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/exchange-rates/rates 200 252 - 293.224 ms
+2026-07-13 17:01:52 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (136ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"136ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 137.602 ms
+2026-07-13 17:01:52 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (145ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"145ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 145.940 ms
+2026-07-13 17:01:52 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (112ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"112ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 112.171 ms
+2026-07-13 17:01:52 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 17:01:52 [INFO]: GET /api/exchange-rates/rates - 200 (296ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"296ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/exchange-rates/rates 200 252 - 296.293 ms
+2026-07-13 17:01:52 [INFO]: User quotations stats fetched {"totalQuotations":3,"pending":0,"inReview":0,"returned":0,"approved":2,"rejected":0,"awarded":1,"notAwarded":0,"totalValue":2587.06,"awardedValue":149.63,"conversionRate":33.3,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":3,"pending":0,"ops_approved":0,"ops_rejected":0,"approved":2,"rejected":0,"awarded":1,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"143ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 17:01:52 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (195ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"195ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:52 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 304 - - 195.174 ms
+2026-07-13 17:01:53 [INFO]: User quotations stats fetched {"totalQuotations":3,"pending":0,"inReview":0,"returned":0,"approved":2,"rejected":0,"awarded":1,"notAwarded":0,"totalValue":2587.06,"awardedValue":149.63,"conversionRate":33.3,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":3,"pending":0,"ops_approved":0,"ops_rejected":0,"approved":2,"rejected":0,"awarded":1,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"143ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 17:01:53 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (179ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"179ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:01:53 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 304 - - 179.646 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 1.919 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.215 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/companies 204 0 - 0.238 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.196 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.275 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.147 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.084 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.082 ms
+2026-07-13 17:04:01 [INFO]: GET /api/companies - 200 (302ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"302ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/companies 304 - - 302.716 ms
+2026-07-13 17:04:01 [INFO]: GET /api/exchange-rates/supported - 200 (314ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"314ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/exchange-rates/supported 200 777 - 314.008 ms
+2026-07-13 17:04:01 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (386ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"386ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 387.216 ms
+2026-07-13 17:04:01 [INFO]: GET /api/customers/gcc-countries - 200 (379ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"379ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/customers/gcc-countries 304 - - 379.821 ms
+2026-07-13 17:04:01 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (455ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"455ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 455.845 ms
+2026-07-13 17:04:01 [INFO]: GET /api/customers/currencies - 200 (66ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"66ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/customers/currencies 304 - - 65.838 ms
+2026-07-13 17:04:01 [INFO]: GET /api/customers/tax-treatments - 200 (69ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/customers/tax-treatments 304 - - 69.108 ms
+2026-07-13 17:04:01 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 17:04:01 [INFO]: GET /api/exchange-rates/rates - 200 (472ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"472ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/exchange-rates/rates 200 252 - 471.911 ms
+2026-07-13 17:04:01 [HTTP]: OPTIONS /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.698 ms
+2026-07-13 17:04:01 [INFO]: User quotations stats fetched {"totalQuotations":3,"pending":0,"inReview":0,"returned":0,"approved":2,"rejected":0,"awarded":1,"notAwarded":0,"totalValue":2587.06,"awardedValue":149.63,"conversionRate":33.3,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":3,"pending":0,"ops_approved":0,"ops_rejected":0,"approved":2,"rejected":0,"awarded":1,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"134ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 17:04:01 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (170ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"170ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:04:01 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 304 - - 170.596 ms
+2026-07-13 17:12:35 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 1.266 ms
+2026-07-13 17:12:35 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.351 ms
+2026-07-13 17:12:35 [HTTP]: OPTIONS /api/companies 204 0 - 0.210 ms
+2026-07-13 17:12:35 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.148 ms
+2026-07-13 17:12:35 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.150 ms
+2026-07-13 17:12:35 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.150 ms
+2026-07-13 17:12:35 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.154 ms
+2026-07-13 17:12:35 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.223 ms
+2026-07-13 17:12:36 [INFO]: GET /api/exchange-rates/supported - 200 (45ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"45ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:36 [HTTP]: GET /api/exchange-rates/supported 200 777 - 45.047 ms
+2026-07-13 17:12:36 [INFO]: GET /api/companies - 200 (67ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"67ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:36 [HTTP]: GET /api/companies 304 - - 67.988 ms
+2026-07-13 17:12:36 [INFO]: GET /api/customers/tax-treatments - 200 (79ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"79ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:36 [HTTP]: GET /api/customers/tax-treatments 304 - - 79.183 ms
+2026-07-13 17:12:36 [INFO]: GET /api/customers/gcc-countries - 200 (70ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"70ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:36 [HTTP]: GET /api/customers/gcc-countries 304 - - 70.008 ms
+2026-07-13 17:12:36 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (130ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"130ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:36 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 304 - - 130.063 ms
+2026-07-13 17:12:36 [INFO]: GET /api/customers/currencies - 200 (68ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"68ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:36 [HTTP]: GET /api/customers/currencies 304 - - 67.804 ms
+2026-07-13 17:12:36 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (231ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"231ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:36 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 232.240 ms
+2026-07-13 17:12:36 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 17:12:36 [INFO]: GET /api/exchange-rates/rates - 200 (267ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"267ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:36 [HTTP]: GET /api/exchange-rates/rates 200 252 - 267.559 ms
+2026-07-13 17:12:38 [HTTP]: OPTIONS /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 204 0 - 0.275 ms
+2026-07-13 17:12:38 [INFO]: User quotations stats fetched {"totalQuotations":3,"pending":0,"inReview":0,"returned":0,"approved":2,"rejected":0,"awarded":1,"notAwarded":0,"totalValue":2587.06,"awardedValue":149.63,"conversionRate":33.3,"actionRequired":0,"totalCustomers":181,"isAllCompanies":false,"statusCounts":{"all":3,"pending":0,"ops_approved":0,"ops_rejected":0,"approved":2,"rejected":0,"awarded":1,"not_awarded":0},"companyId":"69f05bd8116b41bfc6566246","duration":"141ms","userId":"6a474963ee78920a7917f126"}
+2026-07-13 17:12:38 [INFO]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 - 200 (177ms) {"method":"GET","url":"/api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"177ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:12:38 [HTTP]: GET /api/quotations/my-quotations/stats?companyId=69f05bd8116b41bfc6566246 304 - - 178.008 ms
+2026-07-13 17:23:18 [INFO]: Starting application initialization...
+2026-07-13 17:23:18 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use 0.0.0.0:4000 {"code":"EADDRINUSE","errno":-48,"syscall":"listen","address":"0.0.0.0","port":4000}
+Error: listen EADDRINUSE: address already in use 0.0.0.0:4000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at node:net:2206:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2026-07-13 17:23:18 [WARN]: Received uncaughtException, starting graceful shutdown...
+2026-07-13 17:23:18 [INFO]: HTTP server closed
+2026-07-13 17:23:18 [INFO]: 👋 Graceful shutdown completed
+2026-07-13 17:23:18 [INFO]: MongoDB connected: 13.232.237.47
+2026-07-13 17:23:18 [INFO]: Database connected successfully
+2026-07-13 17:23:18 [WARN]: Redis connection failed, continuing without cache: Invalid URL
+2026-07-13 17:23:18 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:23:18 [INFO]: Application initialization completed
+2026-07-13 17:23:19 [INFO]: TRN expiry job: scheduled (0 2 * * *)
+2026-07-13 17:23:21 [HTTP]: GET /api/health 404 149 - 3.705 ms
+2026-07-13 17:23:49 [WARN]: Failed login attempt for shivanshu@megarme.com {"ip":"127.0.0.1"}
+2026-07-13 17:23:49 [ERROR]: POST /api/auth/login - 401 (37ms) {"method":"POST","url":"/api/auth/login","statusCode":401,"duration":"37ms"}
+2026-07-13 17:23:49 [HTTP]: POST /api/auth/login 401 33 - 37.344 ms
+2026-07-13 17:23:58 [WARN]: Failed login attempt for shivanshu@megarme.com {"ip":"127.0.0.1"}
+2026-07-13 17:23:58 [ERROR]: POST /api/auth/login - 401 (34ms) {"method":"POST","url":"/api/auth/login","statusCode":401,"duration":"34ms"}
+2026-07-13 17:23:58 [HTTP]: POST /api/auth/login 401 33 - 34.929 ms
+2026-07-13 17:24:26 [INFO]: User logged in: admin@test.com (admin) {"userId":"69f05ab2116b41bfc65661a9","email":"admin@test.com","role":"admin","ip":"127.0.0.1"}
+2026-07-13 17:24:26 [INFO]: POST /api/auth/login - 200 (158ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"158ms"}
+2026-07-13 17:24:26 [HTTP]: POST /api/auth/login 200 271 - 157.760 ms
+2026-07-13 17:24:34 [INFO]: User logged in: admin@test.com (admin) {"userId":"69f05ab2116b41bfc65661a9","email":"admin@test.com","role":"admin","ip":"127.0.0.1"}
+2026-07-13 17:24:34 [INFO]: POST /api/auth/login - 200 (145ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"145ms"}
+2026-07-13 17:24:34 [HTTP]: POST /api/auth/login 200 271 - 145.059 ms
+2026-07-13 17:24:35 [INFO]: GET /api/companies - 200 (67ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"67ms"}
+2026-07-13 17:24:35 [HTTP]: GET /api/companies 200 640 - 66.791 ms
+2026-07-13 17:24:44 [INFO]: GET /api/customers/sync/status - 200 (109ms) {"method":"GET","url":"/api/customers/sync/status","statusCode":200,"duration":"109ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:24:44 [HTTP]: GET /api/customers/sync/status 200 152 - 109.717 ms
+2026-07-13 17:24:44 [ERROR]: GET /api/customers/sync/status - 400 (34ms) {"method":"GET","url":"/api/customers/sync/status","statusCode":400,"duration":"34ms"}
+2026-07-13 17:24:44 [HTTP]: GET /api/customers/sync/status 400 52 - 34.191 ms
+2026-07-13 17:24:44 [INFO]: GET /api/customers/sync/progress - 200 (70ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"70ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:24:44 [HTTP]: GET /api/customers/sync/progress 200 159 - 70.318 ms
+2026-07-13 17:24:53 [INFO]: POST /api/customers/sync-from-zoho - 202 (107ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":202,"duration":"107ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:24:53 [INFO]: Customer sync started from Zoho for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","startedBy":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:24:53 [INFO]: Starting customer sync for company: Mega Repairing Machinery Equipment LLC (MRME) {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","mode":"INCREMENTAL"}
+2026-07-13 17:24:53 [HTTP]: POST /api/customers/sync-from-zoho 202 112 - 107.471 ms
+2026-07-13 17:24:53 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","mode":"INCREMENTAL"}
+2026-07-13 17:24:55 [ERROR]: Customer fetch failed on first page: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:24:55 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:24:56 [INFO]: GET /api/customers/sync/progress - 200 (69ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:24:56 [HTTP]: GET /api/customers/sync/progress 200 158 - 70.111 ms
+2026-07-13 17:26:11 [INFO]: POST /api/customers/sync-from-zoho - 202 (111ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":202,"duration":"111ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:11 [INFO]: Customer sync started from Zoho for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","startedBy":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:26:11 [INFO]: Starting customer sync for company: Mega Repairing Machinery Equipment LLC (MRME) {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","mode":"INCREMENTAL"}
+2026-07-13 17:26:11 [HTTP]: POST /api/customers/sync-from-zoho 202 112 - 111.570 ms
+2026-07-13 17:26:11 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","mode":"INCREMENTAL"}
+2026-07-13 17:26:11 [ERROR]: POST /api/customers/sync-from-zoho - 409 (99ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":409,"duration":"99ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:11 [HTTP]: POST /api/customers/sync-from-zoho 409 71 - 99.422 ms
+2026-07-13 17:26:12 [INFO]: Zoho access token refreshed successfully
+2026-07-13 17:26:13 [ERROR]: Customer fetch failed on first page: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:26:13 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:22 [INFO]: POST /api/customers/sync-from-zoho?fullSync=true - 202 (105ms) {"method":"POST","url":"/api/customers/sync-from-zoho?fullSync=true","statusCode":202,"duration":"105ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:22 [INFO]: Customer sync started from Zoho for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","startedBy":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:26:22 [INFO]: Starting customer sync for company: Mega Repairing Machinery Equipment LLC (MRME) {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","mode":"FULL SYNC"}
+2026-07-13 17:26:22 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","mode":"FULL SYNC"}
+2026-07-13 17:26:22 [HTTP]: POST /api/customers/sync-from-zoho?fullSync=true 202 112 - 105.312 ms
+2026-07-13 17:26:25 [INFO]: GET /api/customers/sync/progress - 200 (73ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"73ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:25 [HTTP]: GET /api/customers/sync/progress 200 183 - 73.739 ms
+2026-07-13 17:26:29 [INFO]: Customer fetch completed for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","totalUnique":172,"totalWithDuplicates":172}
+2026-07-13 17:26:38 [INFO]: GET /api/customers/sync/progress - 200 (70ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"70ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:38 [HTTP]: GET /api/customers/sync/progress 200 224 - 71.260 ms
+2026-07-13 17:26:41 [INFO]: GET /api/customers/sync/progress - 200 (79ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"79ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:41 [HTTP]: GET /api/customers/sync/progress 200 226 - 79.168 ms
+2026-07-13 17:26:45 [INFO]: GET /api/customers/sync/progress - 200 (70ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"70ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:45 [HTTP]: GET /api/customers/sync/progress 200 226 - 70.491 ms
+2026-07-13 17:26:48 [INFO]: GET /api/customers/sync/progress - 200 (66ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"66ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:48 [HTTP]: GET /api/customers/sync/progress 200 226 - 66.064 ms
+2026-07-13 17:26:50 [INFO]: Customer sync completed for MRME: Created 12, Updated 4, Unchanged 156, Errors 0, Duration 27.87s {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","created":12,"updated":4,"unchanged":156,"errors":0,"totalContactPersons":172,"duration":"27.87s","syncType":"full","partial":false,"failedRecords":[]}
+2026-07-13 17:26:50 [INFO]: Customer sync completed for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","created":12,"updated":4,"errors":0,"total":172,"duration":"27.87s"}
+2026-07-13 17:26:51 [INFO]: GET /api/customers/sync/progress - 200 (75ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"75ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:51 [HTTP]: GET /api/customers/sync/progress 200 225 - 75.682 ms
+2026-07-13 17:27:06 [ERROR]: POST /api/customers/sync/cancel - 400 (69ms) {"method":"POST","url":"/api/customers/sync/cancel","statusCode":400,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:06 [HTTP]: POST /api/customers/sync/cancel 400 58 - 69.740 ms
+2026-07-13 17:27:06 [INFO]: POST /api/customers/sync-from-zoho?fullSync=true - 202 (102ms) {"method":"POST","url":"/api/customers/sync-from-zoho?fullSync=true","statusCode":202,"duration":"102ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:06 [INFO]: Customer sync started from Zoho for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","startedBy":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:27:06 [INFO]: Starting customer sync for company: Mega Repairing Machinery Equipment LLC (MRME) {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","mode":"FULL SYNC"}
+2026-07-13 17:27:06 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","mode":"FULL SYNC"}
+2026-07-13 17:27:06 [HTTP]: POST /api/customers/sync-from-zoho?fullSync=true 202 112 - 102.300 ms
+2026-07-13 17:27:08 [INFO]: Customer sync cancellation requested for company 69f05bd8116b41bfc6566246
+2026-07-13 17:27:08 [INFO]: Customer sync cancellation requested for company: 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:08 [INFO]: POST /api/customers/sync/cancel - 200 (76ms) {"method":"POST","url":"/api/customers/sync/cancel","statusCode":200,"duration":"76ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:08 [HTTP]: POST /api/customers/sync/cancel 200 51 - 75.526 ms
+2026-07-13 17:27:12 [INFO]: GET /api/customers/sync/progress - 200 (70ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"70ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:12 [HTTP]: GET /api/customers/sync/progress 200 157 - 69.931 ms
+2026-07-13 17:27:13 [INFO]: Customer fetch completed for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","totalUnique":172,"totalWithDuplicates":172}
+2026-07-13 17:27:13 [INFO]: Customer sync cancelled by user for company 69f05bd8116b41bfc6566246
+2026-07-13 17:27:13 [WARN]: Customer sync cancelled for company: MRME {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/quotations/6a54ca9bc6581bd246209042 204 0 - 1.217 ms
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566246 204 0 - 0.258 ms
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/companies 204 0 - 0.223 ms
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.468 ms
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.253 ms
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.175 ms
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.265 ms
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.200 ms
+2026-07-13 17:27:31 [INFO]: GET /api/exchange-rates/supported - 200 (38ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":200,"duration":"38ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [HTTP]: GET /api/exchange-rates/supported 200 777 - 38.334 ms
+2026-07-13 17:27:31 [INFO]: GET /api/companies - 200 (71ms) {"method":"GET","url":"/api/companies","statusCode":200,"duration":"71ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [HTTP]: GET /api/companies 304 - - 71.195 ms
+2026-07-13 17:27:31 [INFO]: GET /api/customers/gcc-countries - 200 (75ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":200,"duration":"75ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [HTTP]: GET /api/customers/gcc-countries 304 - - 74.548 ms
+2026-07-13 17:27:31 [INFO]: GET /api/customers/tax-treatments - 200 (92ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":200,"duration":"92ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [HTTP]: GET /api/customers/tax-treatments 304 - - 93.314 ms
+2026-07-13 17:27:31 [INFO]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 200 (167ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"167ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [INFO]: GET /api/customers/currencies - 200 (88ms) {"method":"GET","url":"/api/customers/currencies","statusCode":200,"duration":"88ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [HTTP]: GET /api/customers/currencies 304 - - 87.801 ms
+2026-07-13 17:27:31 [HTTP]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 200 - - 168.478 ms
+2026-07-13 17:27:31 [INFO]: Exchange rates fetched from API for AED {"baseCurrency":"AED","source":"api","ratesCount":9}
+2026-07-13 17:27:31 [INFO]: GET /api/exchange-rates/rates - 200 (169ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":200,"duration":"169ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [HTTP]: GET /api/exchange-rates/rates 200 252 - 169.631 ms
+2026-07-13 17:27:31 [HTTP]: OPTIONS /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 204 0 - 0.177 ms
+2026-07-13 17:27:31 [INFO]: GET /api/quotations/6a54ca9bc6581bd246209042 - 200 (256ms) {"method":"GET","url":"/api/quotations/6a54ca9bc6581bd246209042","statusCode":200,"duration":"256ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:31 [HTTP]: GET /api/quotations/6a54ca9bc6581bd246209042 304 - - 256.646 ms
+2026-07-13 17:27:32 [INFO]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 200 (112ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":200,"duration":"112ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:32 [HTTP]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 304 - - 112.950 ms
+2026-07-13 17:27:36 [INFO]: GET /api/customers/sync/progress - 200 (68ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"68ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:36 [HTTP]: GET /api/customers/sync/progress 200 159 - 67.897 ms
+2026-07-13 17:27:37 [INFO]: GET /api/customers?limit=1&zohoSyncStatus=synced - 200 (105ms) {"method":"GET","url":"/api/customers?limit=1&zohoSyncStatus=synced","statusCode":200,"duration":"105ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:37 [HTTP]: GET /api/customers?limit=1&zohoSyncStatus=synced 200 1347 - 105.438 ms
+2026-07-13 17:27:38 [INFO]: Customer force synced from Zoho: TEST {"customerId":"6a54d280c6581bd2462094e1","customerName":"TEST","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:38 [INFO]: POST /api/customers/sync/force/6a54d280c6581bd2462094e1 - 200 (1357ms) {"method":"POST","url":"/api/customers/sync/force/6a54d280c6581bd2462094e1","statusCode":200,"duration":"1357ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:38 [HTTP]: POST /api/customers/sync/force/6a54d280c6581bd2462094e1 200 569 - 1357.271 ms
+2026-07-13 17:27:38 [INFO]: GET /api/customers?limit=1&zohoSyncStatus=not_synced - 200 (105ms) {"method":"GET","url":"/api/customers?limit=1&zohoSyncStatus=not_synced","statusCode":200,"duration":"105ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:38 [HTTP]: GET /api/customers?limit=1&zohoSyncStatus=not_synced 200 326 - 104.995 ms
+2026-07-13 17:27:58 [WARN]: Invalid company ID format {"companyId":"BADID","ip":"127.0.0.1","path":"/sync-from-zoho","userId":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:27:58 [ERROR]: POST /api/customers/sync-from-zoho - 400 (42ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":400,"duration":"42ms","companyId":"BADID"}
+2026-07-13 17:27:58 [HTTP]: POST /api/customers/sync-from-zoho 400 55 - 42.519 ms
+2026-07-13 17:27:58 [WARN]: Company not found {"companyId":"000000000000000000000001","ip":"127.0.0.1","path":"/sync-from-zoho","userId":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:27:58 [ERROR]: POST /api/customers/sync-from-zoho - 404 (69ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":404,"duration":"69ms","companyId":"000000000000000000000001"}
+2026-07-13 17:27:58 [HTTP]: POST /api/customers/sync-from-zoho 404 47 - 68.833 ms
+2026-07-13 17:28:00 [INFO]: Contact updated in Zoho: test {"contactId":"5723933000010261931","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:28:00 [INFO]: Customer synced with Zoho: test {"customerId":"6a54d280c6581bd2462094e1","customerName":"test","companyId":"69f05bd8116b41bfc6566246","action":"update"}
+2026-07-13 17:28:00 [INFO]: POST /api/customers/6a54d280c6581bd2462094e1/sync - 200 (1982ms) {"method":"POST","url":"/api/customers/6a54d280c6581bd2462094e1/sync","statusCode":200,"duration":"1982ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:28:00 [HTTP]: POST /api/customers/6a54d280c6581bd2462094e1/sync 200 573 - 1982.652 ms
+2026-07-13 17:28:00 [ERROR]: POST /api/customers/sync/force/000000000000000000000099 - 404 (103ms) {"method":"POST","url":"/api/customers/sync/force/000000000000000000000099","statusCode":404,"duration":"103ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:28:00 [HTTP]: POST /api/customers/sync/force/000000000000000000000099 404 48 - 103.223 ms
+2026-07-13 17:31:16 [WARN]: Received SIGTERM, starting graceful shutdown...
+2026-07-13 17:31:16 [INFO]: HTTP server closed
+2026-07-13 17:31:16 [INFO]: 👋 Graceful shutdown completed
+2026-07-13 17:31:20 [INFO]: Starting application initialization...
+2026-07-13 17:31:20 [INFO]: 🚀 Server running on port 4000
+2026-07-13 17:31:20 [INFO]: 📡 Environment: production
+2026-07-13 17:31:20 [INFO]: MongoDB connected: 13.232.237.47
+2026-07-13 17:31:20 [INFO]: Database connected successfully
+2026-07-13 17:31:20 [WARN]: Redis connection failed, continuing without cache: Invalid URL
+2026-07-13 17:31:20 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:31:20 [INFO]: Application initialization completed
+2026-07-13 17:31:20 [INFO]: TRN expiry job: scheduled (0 2 * * *)
+2026-07-13 17:31:22 [INFO]: User logged in: admin@test.com (admin) {"userId":"69f05ab2116b41bfc65661a9","email":"admin@test.com","role":"admin","ip":"127.0.0.1"}
+2026-07-13 17:31:22 [INFO]: POST /api/auth/login - 200 (197ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"197ms"}
+2026-07-13 17:31:22 [HTTP]: POST /api/auth/login 200 271 - 197.756 ms
+2026-07-13 17:31:22 [INFO]: POST /api/customers/sync-from-zoho - 202 (108ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":202,"duration":"108ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:31:22 [INFO]: Customer sync started from Zoho for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","startedBy":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:31:22 [INFO]: Starting customer sync for company: Mega Repairing Machinery Equipment LLC (MRME) {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","mode":"INCREMENTAL"}
+2026-07-13 17:31:22 [HTTP]: POST /api/customers/sync-from-zoho 202 112 - 107.877 ms
+2026-07-13 17:31:22 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","mode":"INCREMENTAL"}
+2026-07-13 17:31:24 [ERROR]: Customer fetch failed on first page: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:31:24 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:31:31 [INFO]: GET /api/customers/sync/progress - 200 (74ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"74ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:31:31 [HTTP]: GET /api/customers/sync/progress 200 158 - 74.723 ms
+2026-07-13 17:33:54 [WARN]: Received SIGTERM, starting graceful shutdown...
+2026-07-13 17:33:54 [INFO]: HTTP server closed
+2026-07-13 17:33:54 [INFO]: 👋 Graceful shutdown completed
+2026-07-13 17:33:57 [INFO]: Starting application initialization...
+2026-07-13 17:33:57 [INFO]: 🚀 Server running on port 4000
+2026-07-13 17:33:57 [INFO]: 📡 Environment: production
+2026-07-13 17:33:57 [INFO]: MongoDB connected: 13.232.237.47
+2026-07-13 17:33:57 [INFO]: Database connected successfully
+2026-07-13 17:33:58 [WARN]: Redis connection failed, continuing without cache: Invalid URL
+2026-07-13 17:33:58 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:33:58 [INFO]: Application initialization completed
+2026-07-13 17:33:58 [INFO]: TRN expiry job: scheduled (0 2 * * *)
+2026-07-13 17:34:00 [INFO]: User logged in: admin@test.com (admin) {"userId":"69f05ab2116b41bfc65661a9","email":"admin@test.com","role":"admin","ip":"127.0.0.1"}
+2026-07-13 17:34:00 [INFO]: POST /api/auth/login - 200 (171ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"171ms"}
+2026-07-13 17:34:00 [HTTP]: POST /api/auth/login 200 271 - 171.299 ms
+2026-07-13 17:34:00 [INFO]: POST /api/customers/sync-from-zoho - 202 (97ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":202,"duration":"97ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:34:00 [INFO]: Customer sync started from Zoho for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","startedBy":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:34:00 [INFO]: Starting customer sync for company: Mega Repairing Machinery Equipment LLC (MRME) {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","mode":"INCREMENTAL"}
+2026-07-13 17:34:00 [HTTP]: POST /api/customers/sync-from-zoho 202 112 - 97.102 ms
+2026-07-13 17:34:00 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","mode":"INCREMENTAL"}
+2026-07-13 17:34:01 [ERROR]: Customer fetch failed on first page: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:34:01 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:34:03 [INFO]: GET /api/customers/sync/progress - 200 (69ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:34:03 [HTTP]: GET /api/customers/sync/progress 200 158 - 70.323 ms
+2026-07-13 17:36:21 [WARN]: Received SIGTERM, starting graceful shutdown...
+2026-07-13 17:36:21 [INFO]: HTTP server closed
+2026-07-13 17:36:21 [INFO]: 👋 Graceful shutdown completed
+2026-07-13 17:36:24 [INFO]: Starting application initialization...
+2026-07-13 17:36:24 [INFO]: 🚀 Server running on port 4000
+2026-07-13 17:36:24 [INFO]: 📡 Environment: production
+2026-07-13 17:36:24 [INFO]: MongoDB connected: 13.232.237.47
+2026-07-13 17:36:24 [INFO]: Database connected successfully
+2026-07-13 17:36:24 [WARN]: Redis connection failed, continuing without cache: Invalid URL
+2026-07-13 17:36:24 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:36:24 [INFO]: Application initialization completed
+2026-07-13 17:36:24 [INFO]: TRN expiry job: scheduled (0 2 * * *)
+2026-07-13 17:36:27 [INFO]: User logged in: admin@test.com (admin) {"userId":"69f05ab2116b41bfc65661a9","email":"admin@test.com","role":"admin","ip":"127.0.0.1"}
+2026-07-13 17:36:27 [INFO]: POST /api/auth/login - 200 (170ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"170ms"}
+2026-07-13 17:36:27 [HTTP]: POST /api/auth/login 200 271 - 170.582 ms
+2026-07-13 17:36:27 [INFO]: POST /api/customers/sync-from-zoho - 202 (104ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":202,"duration":"104ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:36:27 [INFO]: Customer sync started from Zoho for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","startedBy":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:36:27 [INFO]: Starting customer sync for company: Mega Repairing Machinery Equipment LLC (MRME) {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","mode":"INCREMENTAL"}
+2026-07-13 17:36:27 [HTTP]: POST /api/customers/sync-from-zoho 202 112 - 104.010 ms
+2026-07-13 17:36:27 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","mode":"INCREMENTAL"}
+2026-07-13 17:36:28 [ERROR]: Customer fetch failed on first page: Invalid value passed for filter_by {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:36:28 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for filter_by {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:36:30 [INFO]: GET /api/customers/sync/progress - 200 (78ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"78ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:36:30 [HTTP]: GET /api/customers/sync/progress 200 149 - 78.565 ms
+2026-07-13 17:37:58 [INFO]: User logged in: admin@test.com (admin) {"userId":"69f05ab2116b41bfc65661a9","email":"admin@test.com","role":"admin","ip":"127.0.0.1"}
+2026-07-13 17:37:58 [INFO]: POST /api/auth/login - 200 (171ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"171ms"}
+2026-07-13 17:37:58 [HTTP]: POST /api/auth/login 200 271 - 171.749 ms
+2026-07-13 17:40:02 [WARN]: Received SIGTERM, starting graceful shutdown...
+2026-07-13 17:40:02 [INFO]: HTTP server closed
+2026-07-13 17:40:02 [INFO]: 👋 Graceful shutdown completed
+2026-07-13 17:40:06 [INFO]: Starting application initialization...
+2026-07-13 17:40:06 [INFO]: 🚀 Server running on port 4000
+2026-07-13 17:40:06 [INFO]: 📡 Environment: production
+2026-07-13 17:40:06 [INFO]: MongoDB connected: 13.232.237.47
+2026-07-13 17:40:06 [INFO]: Database connected successfully
+2026-07-13 17:40:06 [WARN]: Redis connection failed, continuing without cache: Invalid URL
+2026-07-13 17:40:06 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:40:06 [INFO]: Application initialization completed
+2026-07-13 17:40:06 [INFO]: TRN expiry job: scheduled (0 2 * * *)
+2026-07-13 17:40:09 [INFO]: User logged in: admin@test.com (admin) {"userId":"69f05ab2116b41bfc65661a9","email":"admin@test.com","role":"admin","ip":"127.0.0.1"}
+2026-07-13 17:40:09 [INFO]: POST /api/auth/login - 200 (166ms) {"method":"POST","url":"/api/auth/login","statusCode":200,"duration":"166ms"}
+2026-07-13 17:40:09 [HTTP]: POST /api/auth/login 200 271 - 168.111 ms
+2026-07-13 17:40:09 [INFO]: POST /api/customers/sync-from-zoho - 202 (101ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":202,"duration":"101ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:09 [INFO]: Customer sync started from Zoho for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","startedBy":"69f05ab2116b41bfc65661a9"}
+2026-07-13 17:40:09 [INFO]: Starting customer sync for company: Mega Repairing Machinery Equipment LLC (MRME) {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","mode":"INCREMENTAL"}
+2026-07-13 17:40:09 [HTTP]: POST /api/customers/sync-from-zoho 202 112 - 101.632 ms
+2026-07-13 17:40:09 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","mode":"INCREMENTAL"}
+2026-07-13 17:40:12 [INFO]: GET /api/customers/sync/progress - 200 (77ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"77ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:12 [HTTP]: GET /api/customers/sync/progress 200 183 - 78.447 ms
+2026-07-13 17:40:15 [INFO]: Customer fetch completed for company 69f05bd8116b41bfc6566246 {"companyId":"69f05bd8116b41bfc6566246","totalUnique":172,"totalWithDuplicates":172}
+2026-07-13 17:40:15 [INFO]: GET /api/customers/sync/progress - 200 (71ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"71ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:15 [HTTP]: GET /api/customers/sync/progress 200 183 - 70.981 ms
+2026-07-13 17:40:18 [INFO]: GET /api/customers/sync/progress - 200 (71ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"71ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:18 [HTTP]: GET /api/customers/sync/progress 200 223 - 71.392 ms
+2026-07-13 17:40:21 [INFO]: GET /api/customers/sync/progress - 200 (72ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"72ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:21 [HTTP]: GET /api/customers/sync/progress 200 223 - 73.529 ms
+2026-07-13 17:40:25 [INFO]: GET /api/customers/sync/progress - 200 (70ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"70ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:25 [HTTP]: GET /api/customers/sync/progress 200 223 - 71.102 ms
+2026-07-13 17:40:28 [INFO]: GET /api/customers/sync/progress - 200 (68ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"68ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:28 [HTTP]: GET /api/customers/sync/progress 200 223 - 69.511 ms
+2026-07-13 17:40:31 [INFO]: GET /api/customers/sync/progress - 200 (72ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"72ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:31 [HTTP]: GET /api/customers/sync/progress 200 225 - 73.765 ms
+2026-07-13 17:40:34 [INFO]: GET /api/customers/sync/progress - 200 (75ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"75ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:34 [HTTP]: GET /api/customers/sync/progress 200 224 - 75.792 ms
+2026-07-13 17:40:37 [INFO]: GET /api/customers/sync/progress - 200 (69ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:37 [HTTP]: GET /api/customers/sync/progress 200 224 - 71.974 ms
+2026-07-13 17:40:38 [INFO]: Customer sync completed for MRME: Created 0, Updated 1, Unchanged 171, Errors 0, Duration 29.01s {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","created":0,"updated":1,"unchanged":171,"errors":0,"totalContactPersons":172,"duration":"29.01s","syncType":"incremental","partial":false,"failedRecords":[]}
+2026-07-13 17:40:38 [INFO]: Customer sync completed for company: MRME {"companyId":"69f05bd8116b41bfc6566246","companyCode":"MRME","created":0,"updated":1,"errors":0,"total":172,"duration":"29.01s"}
+2026-07-13 17:40:40 [INFO]: GET /api/customers/sync/progress - 200 (69ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:40 [HTTP]: GET /api/customers/sync/progress 200 223 - 74.428 ms
+2026-07-13 17:40:41 [INFO]: GET /api/customers/search?query=test - 200 (100ms) {"method":"GET","url":"/api/customers/search?query=test","statusCode":200,"duration":"100ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:41 [HTTP]: GET /api/customers/search?query=test 200 2231 - 100.849 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248 204 0 - 1.279 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/customers?companyId=69f05bd8116b41bfc6566248 204 0 - 0.277 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/companies 204 0 - 0.107 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/customers/currencies 204 0 - 0.106 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/customers/tax-treatments 204 0 - 0.140 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/exchange-rates/rates 204 0 - 0.272 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/exchange-rates/supported 204 0 - 0.119 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/customers/gcc-countries 204 0 - 0.087 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/admin/dashboard?companyId=69f05bd8116b41bfc6566248 204 0 - 0.734 ms
+2026-07-13 17:43:34 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc 204 0 - 0.299 ms
+2026-07-13 17:43:34 [INFO]: Admin dashboard stats fetched successfully {"totalQuotations":21,"totalCustomers":110,"actionRequired":1,"totalRevenue":3457.54,"awardedValue":91338.25,"conversionRate":28.57,"companyId":"69f05bd8116b41bfc6566248","duration":"181ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 17:43:34 [INFO]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566248 - 200 (220ms) {"method":"GET","url":"/api/admin/dashboard?companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"220ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:34 [HTTP]: GET /api/admin/dashboard?companyId=69f05bd8116b41bfc6566248 200 615 - 220.015 ms
+2026-07-13 17:43:34 [INFO]: Admin fetched 20 quotations (page 1/2) {"totalCount":21,"page":1,"limit":20,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566248","search":""},"duration":"197ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 17:43:34 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc - 200 (234ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"234ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:34 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc 200 - - 236.454 ms
+2026-07-13 17:43:36 [HTTP]: OPTIONS /api/customers/stats?companyId=69f05bd8116b41bfc6566248 204 0 - 0.389 ms
+2026-07-13 17:43:36 [HTTP]: OPTIONS /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 204 0 - 0.219 ms
+2026-07-13 17:43:36 [HTTP]: OPTIONS /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 204 0 - 0.226 ms
+2026-07-13 17:43:36 [INFO]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566248 - 200 (112ms) {"method":"GET","url":"/api/customers/stats?companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"112ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:36 [HTTP]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566248 304 - - 113.435 ms
+2026-07-13 17:43:36 [INFO]: GET /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 - 200 (148ms) {"method":"GET","url":"/api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"148ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:36 [HTTP]: GET /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 200 - - 148.104 ms
+2026-07-13 17:43:36 [INFO]: GET /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 - 200 (135ms) {"method":"GET","url":"/api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"135ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:36 [HTTP]: GET /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 304 - - 136.425 ms
+2026-07-13 17:43:37 [HTTP]: OPTIONS /api/customers/sync-from-zoho?fullSync=true 204 0 - 0.772 ms
+2026-07-13 17:43:38 [INFO]: POST /api/customers/sync-from-zoho?fullSync=true - 202 (101ms) {"method":"POST","url":"/api/customers/sync-from-zoho?fullSync=true","statusCode":202,"duration":"101ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:38 [INFO]: Customer sync started from Zoho for company: MGCC {"companyId":"69f05bd8116b41bfc6566248","companyCode":"MGCC","startedBy":"6a4748c1ee78920a7917f11a"}
+2026-07-13 17:43:38 [INFO]: Starting customer sync for company: Megarme General Contracting Co LLC (MGCC) {"companyId":"69f05bd8116b41bfc6566248","companyCode":"MGCC","mode":"FULL SYNC"}
+2026-07-13 17:43:38 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566248 {"companyId":"69f05bd8116b41bfc6566248","mode":"FULL SYNC"}
+2026-07-13 17:43:38 [HTTP]: POST /api/customers/sync-from-zoho?fullSync=true 202 108 - 101.156 ms
+2026-07-13 17:43:39 [HTTP]: OPTIONS /api/customers/sync/progress 204 0 - 0.561 ms
+2026-07-13 17:43:39 [INFO]: GET /api/customers/sync/progress - 200 (74ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"74ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:39 [HTTP]: GET /api/customers/sync/progress 200 183 - 74.438 ms
+2026-07-13 17:43:40 [INFO]: GET /api/customers/sync/progress - 200 (72ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"72ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:40 [HTTP]: GET /api/customers/sync/progress 304 - - 72.974 ms
+2026-07-13 17:43:41 [INFO]: GET /api/customers/sync/progress - 200 (80ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"80ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:41 [HTTP]: GET /api/customers/sync/progress 304 - - 80.211 ms
+2026-07-13 17:43:42 [INFO]: GET /api/customers/sync/progress - 200 (72ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"72ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:42 [HTTP]: GET /api/customers/sync/progress 304 - - 73.789 ms
+2026-07-13 17:43:44 [INFO]: GET /api/customers/sync/progress - 200 (79ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"79ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:44 [HTTP]: GET /api/customers/sync/progress 304 - - 79.335 ms
+2026-07-13 17:43:44 [INFO]: Customer fetch completed for company 69f05bd8116b41bfc6566248 {"companyId":"69f05bd8116b41bfc6566248","totalUnique":112,"totalWithDuplicates":112}
+2026-07-13 17:43:45 [HTTP]: OPTIONS /api/customers/sync/progress 204 0 - 0.640 ms
+2026-07-13 17:43:45 [INFO]: GET /api/customers/sync/progress - 200 (71ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"71ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:45 [HTTP]: GET /api/customers/sync/progress 200 183 - 71.820 ms
+2026-07-13 17:43:46 [INFO]: GET /api/customers/sync/progress - 200 (80ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"80ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:46 [HTTP]: GET /api/customers/sync/progress 200 223 - 81.595 ms
+2026-07-13 17:43:47 [INFO]: GET /api/customers/sync/progress - 200 (80ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"80ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:47 [HTTP]: GET /api/customers/sync/progress 200 223 - 81.234 ms
+2026-07-13 17:43:49 [INFO]: GET /api/customers/sync/progress - 200 (79ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"79ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:49 [HTTP]: GET /api/customers/sync/progress 200 223 - 79.364 ms
+2026-07-13 17:43:50 [INFO]: GET /api/customers/sync/progress - 200 (83ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"83ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:50 [HTTP]: GET /api/customers/sync/progress 200 223 - 83.621 ms
+2026-07-13 17:43:51 [HTTP]: OPTIONS /api/customers/sync/progress 204 0 - 0.459 ms
+2026-07-13 17:43:51 [INFO]: GET /api/customers/sync/progress - 200 (80ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"80ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:51 [HTTP]: GET /api/customers/sync/progress 200 223 - 81.072 ms
+2026-07-13 17:43:52 [INFO]: GET /api/customers/sync/progress - 200 (80ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"80ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:52 [HTTP]: GET /api/customers/sync/progress 200 223 - 81.232 ms
+2026-07-13 17:43:53 [INFO]: GET /api/customers/sync/progress - 200 (72ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"72ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:53 [HTTP]: GET /api/customers/sync/progress 200 223 - 73.363 ms
+2026-07-13 17:43:55 [INFO]: GET /api/customers/sync/progress - 200 (77ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"77ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:55 [HTTP]: GET /api/customers/sync/progress 200 222 - 77.813 ms
+2026-07-13 17:43:56 [INFO]: GET /api/customers/sync/progress - 200 (80ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"80ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:56 [HTTP]: GET /api/customers/sync/progress 200 222 - 80.865 ms
+2026-07-13 17:43:56 [HTTP]: OPTIONS /api/customers/sync/cancel 204 0 - 0.337 ms
+2026-07-13 17:43:56 [INFO]: Customer sync cancellation requested for company 69f05bd8116b41bfc6566248
+2026-07-13 17:43:56 [INFO]: Customer sync cancellation requested for company: 69f05bd8116b41bfc6566248 {"companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:56 [INFO]: POST /api/customers/sync/cancel - 200 (69ms) {"method":"POST","url":"/api/customers/sync/cancel","statusCode":200,"duration":"69ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:56 [HTTP]: POST /api/customers/sync/cancel 200 51 - 69.159 ms
+2026-07-13 17:43:57 [HTTP]: OPTIONS /api/customers/sync/progress 204 0 - 0.522 ms
+2026-07-13 17:43:57 [INFO]: GET /api/customers/sync/progress - 200 (78ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"78ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:43:57 [HTTP]: GET /api/customers/sync/progress 200 224 - 78.940 ms
+2026-07-13 17:43:57 [INFO]: Customer sync cancelled by user for company 69f05bd8116b41bfc6566248
+2026-07-13 17:43:57 [WARN]: Customer sync cancelled for company: MGCC {"companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:00 [HTTP]: OPTIONS /api/customers/sync-from-zoho?fullSync=true 204 0 - 0.330 ms
+2026-07-13 17:44:00 [INFO]: POST /api/customers/sync-from-zoho?fullSync=true - 202 (98ms) {"method":"POST","url":"/api/customers/sync-from-zoho?fullSync=true","statusCode":202,"duration":"98ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:00 [INFO]: Customer sync started from Zoho for company: MGCC {"companyId":"69f05bd8116b41bfc6566248","companyCode":"MGCC","startedBy":"6a4748c1ee78920a7917f11a"}
+2026-07-13 17:44:00 [INFO]: Starting customer sync for company: Megarme General Contracting Co LLC (MGCC) {"companyId":"69f05bd8116b41bfc6566248","companyCode":"MGCC","mode":"FULL SYNC"}
+2026-07-13 17:44:00 [INFO]: Starting customer fetch for company 69f05bd8116b41bfc6566248 {"companyId":"69f05bd8116b41bfc6566248","mode":"FULL SYNC"}
+2026-07-13 17:44:00 [HTTP]: POST /api/customers/sync-from-zoho?fullSync=true 202 108 - 99.415 ms
+2026-07-13 17:44:01 [INFO]: GET /api/customers/sync/progress - 200 (65ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"65ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:01 [HTTP]: GET /api/customers/sync/progress 200 183 - 67.479 ms
+2026-07-13 17:44:02 [HTTP]: OPTIONS /api/customers/sync/progress 204 0 - 0.185 ms
+2026-07-13 17:44:03 [INFO]: GET /api/customers/sync/progress - 200 (61ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"61ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:03 [HTTP]: GET /api/customers/sync/progress 304 - - 62.226 ms
+2026-07-13 17:44:04 [INFO]: GET /api/customers/sync/progress - 200 (71ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"71ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:04 [HTTP]: GET /api/customers/sync/progress 304 - - 71.986 ms
+2026-07-13 17:44:04 [INFO]: Customer fetch completed for company 69f05bd8116b41bfc6566248 {"companyId":"69f05bd8116b41bfc6566248","totalUnique":112,"totalWithDuplicates":112}
+2026-07-13 17:44:05 [INFO]: GET /api/customers/sync/progress - 200 (73ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"73ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:05 [HTTP]: GET /api/customers/sync/progress 200 183 - 74.566 ms
+2026-07-13 17:44:06 [INFO]: GET /api/customers/sync/progress - 200 (76ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"76ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:06 [HTTP]: GET /api/customers/sync/progress 200 223 - 76.142 ms
+2026-07-13 17:44:07 [INFO]: GET /api/customers/sync/progress - 200 (90ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"90ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:07 [HTTP]: GET /api/customers/sync/progress 200 223 - 90.414 ms
+2026-07-13 17:44:08 [HTTP]: OPTIONS /api/customers/sync/progress 204 0 - 0.356 ms
+2026-07-13 17:44:09 [INFO]: GET /api/customers/sync/progress - 200 (71ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"71ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:09 [HTTP]: GET /api/customers/sync/progress 200 223 - 71.940 ms
+2026-07-13 17:44:10 [INFO]: GET /api/customers/sync/progress - 200 (75ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"75ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:10 [HTTP]: GET /api/customers/sync/progress 200 223 - 76.781 ms
+2026-07-13 17:44:11 [INFO]: GET /api/customers/sync/progress - 200 (63ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"63ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:11 [HTTP]: GET /api/customers/sync/progress 200 223 - 64.393 ms
+2026-07-13 17:44:12 [INFO]: GET /api/customers/sync/progress - 200 (70ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"70ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:12 [HTTP]: GET /api/customers/sync/progress 200 159 - 71.165 ms
+2026-07-13 17:44:13 [INFO]: GET /api/customers/sync/progress - 200 (79ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"79ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:13 [HTTP]: GET /api/customers/sync/progress 200 223 - 82.241 ms
+2026-07-13 17:44:14 [HTTP]: OPTIONS /api/customers/sync/progress 204 0 - 0.427 ms
+2026-07-13 17:44:15 [INFO]: GET /api/customers/sync/progress - 200 (76ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"76ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:15 [HTTP]: GET /api/customers/sync/progress 200 223 - 76.752 ms
+2026-07-13 17:44:16 [INFO]: GET /api/customers/sync/progress - 200 (76ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"76ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:16 [HTTP]: GET /api/customers/sync/progress 200 223 - 76.090 ms
+2026-07-13 17:44:17 [INFO]: GET /api/customers/sync/progress - 200 (74ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"74ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:17 [HTTP]: GET /api/customers/sync/progress 200 223 - 75.601 ms
+2026-07-13 17:44:18 [INFO]: GET /api/customers/sync/progress - 200 (67ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"67ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:18 [HTTP]: GET /api/customers/sync/progress 200 225 - 68.289 ms
+2026-07-13 17:44:19 [INFO]: GET /api/customers/sync/progress - 200 (73ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"73ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:19 [HTTP]: GET /api/customers/sync/progress 200 225 - 74.045 ms
+2026-07-13 17:44:20 [INFO]: Customer sync completed for MGCC: Created 0, Updated 0, Unchanged 112, Errors 0, Duration 19.81s {"companyId":"69f05bd8116b41bfc6566248","companyCode":"MGCC","created":0,"updated":0,"unchanged":112,"errors":0,"totalContactPersons":112,"duration":"19.81s","syncType":"full","partial":false,"failedRecords":[]}
+2026-07-13 17:44:20 [INFO]: Customer sync completed for company: MGCC {"companyId":"69f05bd8116b41bfc6566248","companyCode":"MGCC","created":0,"updated":0,"errors":0,"total":112,"duration":"19.81s"}
+2026-07-13 17:44:20 [HTTP]: OPTIONS /api/customers/sync/progress 204 0 - 0.380 ms
+2026-07-13 17:44:21 [INFO]: GET /api/customers/sync/progress - 200 (82ms) {"method":"GET","url":"/api/customers/sync/progress","statusCode":200,"duration":"82ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:21 [HTTP]: GET /api/customers/sync/progress 200 223 - 82.823 ms
+2026-07-13 17:44:22 [HTTP]: OPTIONS /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 204 0 - 0.329 ms
+2026-07-13 17:44:22 [HTTP]: OPTIONS /api/customers/stats?companyId=69f05bd8116b41bfc6566248 204 0 - 0.207 ms
+2026-07-13 17:44:22 [INFO]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566248 - 200 (110ms) {"method":"GET","url":"/api/customers/stats?companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"110ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:22 [HTTP]: GET /api/customers/stats?companyId=69f05bd8116b41bfc6566248 200 159 - 110.381 ms
+2026-07-13 17:44:22 [INFO]: GET /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 - 200 (147ms) {"method":"GET","url":"/api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248","statusCode":200,"duration":"147ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:44:22 [HTTP]: GET /api/customers?page=1&limit=20&sortBy=createdAt&sortOrder=desc&companyId=69f05bd8116b41bfc6566248 200 - - 149.163 ms
+2026-07-13 17:48:20 [HTTP]: OPTIONS /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc 204 0 - 2.092 ms
+2026-07-13 17:48:20 [INFO]: Admin fetched 20 quotations (page 1/2) {"totalCount":21,"page":1,"limit":20,"totalPages":2,"sortBy":"createdAt","sortDir":"desc","filters":{"companyId":"69f05bd8116b41bfc6566248","search":""},"duration":"193ms","adminId":"6a4748c1ee78920a7917f11a"}
+2026-07-13 17:48:20 [INFO]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc - 200 (248ms) {"method":"GET","url":"/api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc","statusCode":200,"duration":"248ms","companyId":"69f05bd8116b41bfc6566248"}
+2026-07-13 17:48:20 [HTTP]: GET /api/admin/quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566248&sortBy=createdAt&sortDir=desc 304 - - 248.978 ms

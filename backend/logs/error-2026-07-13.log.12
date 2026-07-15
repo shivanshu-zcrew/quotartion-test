@@ -1,0 +1,38 @@
+2026-07-13 16:49:33 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 16:53:52 [ERROR]: GET /api/customers?companyId=69f05bd8116b41bfc6566246 - 401 (5ms) {"method":"GET","url":"/api/customers?companyId=69f05bd8116b41bfc6566246","statusCode":401,"duration":"5ms"}
+2026-07-13 16:53:52 [ERROR]: GET /api/exchange-rates/rates - 401 (1ms) {"method":"GET","url":"/api/exchange-rates/rates","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [ERROR]: GET /api/companies - 401 (1ms) {"method":"GET","url":"/api/companies","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [ERROR]: GET /api/customers/currencies - 401 (1ms) {"method":"GET","url":"/api/customers/currencies","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [ERROR]: GET /api/exchange-rates/supported - 401 (0ms) {"method":"GET","url":"/api/exchange-rates/supported","statusCode":401,"duration":"0ms"}
+2026-07-13 16:53:52 [ERROR]: GET /api/customers/gcc-countries - 401 (1ms) {"method":"GET","url":"/api/customers/gcc-countries","statusCode":401,"duration":"1ms"}
+2026-07-13 16:53:52 [ERROR]: GET /api/customers/tax-treatments - 401 (0ms) {"method":"GET","url":"/api/customers/tax-treatments","statusCode":401,"duration":"0ms"}
+2026-07-13 16:53:52 [ERROR]: GET /api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246 - 401 (1ms) {"method":"GET","url":"/api/quotations/my-quotations?page=1&limit=20&companyId=69f05bd8116b41bfc6566246","statusCode":401,"duration":"1ms"}
+2026-07-13 17:23:18 [ERROR]: Uncaught Exception: listen EADDRINUSE: address already in use 0.0.0.0:4000 {"code":"EADDRINUSE","errno":-48,"syscall":"listen","address":"0.0.0.0","port":4000}
+Error: listen EADDRINUSE: address already in use 0.0.0.0:4000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at node:net:2206:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2026-07-13 17:23:18 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:23:49 [ERROR]: POST /api/auth/login - 401 (37ms) {"method":"POST","url":"/api/auth/login","statusCode":401,"duration":"37ms"}
+2026-07-13 17:23:58 [ERROR]: POST /api/auth/login - 401 (34ms) {"method":"POST","url":"/api/auth/login","statusCode":401,"duration":"34ms"}
+2026-07-13 17:24:44 [ERROR]: GET /api/customers/sync/status - 400 (34ms) {"method":"GET","url":"/api/customers/sync/status","statusCode":400,"duration":"34ms"}
+2026-07-13 17:24:55 [ERROR]: Customer fetch failed on first page: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:24:55 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:11 [ERROR]: POST /api/customers/sync-from-zoho - 409 (99ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":409,"duration":"99ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:26:13 [ERROR]: Customer fetch failed on first page: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:26:13 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:06 [ERROR]: POST /api/customers/sync/cancel - 400 (69ms) {"method":"POST","url":"/api/customers/sync/cancel","statusCode":400,"duration":"69ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:27:58 [ERROR]: POST /api/customers/sync-from-zoho - 400 (42ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":400,"duration":"42ms","companyId":"BADID"}
+2026-07-13 17:27:58 [ERROR]: POST /api/customers/sync-from-zoho - 404 (69ms) {"method":"POST","url":"/api/customers/sync-from-zoho","statusCode":404,"duration":"69ms","companyId":"000000000000000000000001"}
+2026-07-13 17:28:00 [ERROR]: POST /api/customers/sync/force/000000000000000000000099 - 404 (103ms) {"method":"POST","url":"/api/customers/sync/force/000000000000000000000099","statusCode":404,"duration":"103ms","companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:31:20 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:31:24 [ERROR]: Customer fetch failed on first page: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:31:24 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:33:58 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:34:01 [ERROR]: Customer fetch failed on first page: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:34:01 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for last_modified_time {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:36:24 [ERROR]: Zoho sync error: Company is required for sync
+2026-07-13 17:36:28 [ERROR]: Customer fetch failed on first page: Invalid value passed for filter_by {"companyId":"69f05bd8116b41bfc6566246","kind":"client_error"}
+2026-07-13 17:36:28 [ERROR]: Customer sync failed for company: MRME: Invalid value passed for filter_by {"companyId":"69f05bd8116b41bfc6566246"}
+2026-07-13 17:40:06 [ERROR]: Zoho sync error: Company is required for sync

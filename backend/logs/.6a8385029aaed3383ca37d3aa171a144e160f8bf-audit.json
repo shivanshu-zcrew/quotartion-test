@@ -1,0 +1,95 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "logs/.6a8385029aaed3383ca37d3aa171a144e160f8bf-audit.json",
+    "files": [
+        {
+            "date": 1783056298824,
+            "name": "logs/combined-2026-07-03.log",
+            "hash": "4008fb0b1e219d90e17cf0fa24525ab449640e4d5d29b36adcf310d9d46d2a7b"
+        },
+        {
+            "date": 1783932990693,
+            "name": "logs/combined-2026-07-13.log",
+            "hash": "101819e74fd3bb801966a383bbff733f102862ca3b9ebbdc4d393da56027585a"
+        },
+        {
+            "date": 1783941472789,
+            "name": "logs/combined-2026-07-13.log.1",
+            "hash": "db6216637807b39c2abc6effa3ad90050546f343d48d162be2cb7e41ad479072"
+        },
+        {
+            "date": 1783941474172,
+            "name": "logs/combined-2026-07-13.log.2",
+            "hash": "c0eebb200a08fbd1241117a45a2eb700de5301b6b4833d74741043faa9cbc8bf"
+        },
+        {
+            "date": 1783941475659,
+            "name": "logs/combined-2026-07-13.log.3",
+            "hash": "ad32619f33f90c1d71ce86fa2bcd8d1e28ce50474921e1482d310952020ed9a8"
+        },
+        {
+            "date": 1783941477089,
+            "name": "logs/combined-2026-07-13.log.4",
+            "hash": "dee727c2ca8941c32f2465d17ff37752fdc02bb1760c15339d3800286b51fe17"
+        },
+        {
+            "date": 1783941478398,
+            "name": "logs/combined-2026-07-13.log.5",
+            "hash": "cad2282a27ef38cdcde2a49252e66d700fc9e87ed70f470153a3a908bdd32596"
+        },
+        {
+            "date": 1783941479723,
+            "name": "logs/combined-2026-07-13.log.6",
+            "hash": "67441d11b4ce338d26745bd91c404ff27aca0f3c467143d7359aa42ac70d34e0"
+        },
+        {
+            "date": 1783941481054,
+            "name": "logs/combined-2026-07-13.log.7",
+            "hash": "49eef5642ae53f521a6c073d6707b0333a1755e6a52c192cb8fc67205a257ce0"
+        },
+        {
+            "date": 1783941482377,
+            "name": "logs/combined-2026-07-13.log.8",
+            "hash": "602ffe8effca2973a6ef4306b143e23cfee8c2c32ac1433ea54e9d9685c1b668"
+        },
+        {
+            "date": 1783941483716,
+            "name": "logs/combined-2026-07-13.log.9",
+            "hash": "83ae700ca22e08e3ed6674257c255451400ccb9b232fb4312aa96403cc03a0a9"
+        },
+        {
+            "date": 1783941485061,
+            "name": "logs/combined-2026-07-13.log.10",
+            "hash": "623867e97588ed137357f435654e8f4523f30f510c4b56e6ed760a5a35de6f73"
+        },
+        {
+            "date": 1783941486383,
+            "name": "logs/combined-2026-07-13.log.11",
+            "hash": "191e71d2c9df2dcb6a6fbda54d3808032917716a381890f9a785595e95d3abc7"
+        },
+        {
+            "date": 1783941487786,
+            "name": "logs/combined-2026-07-13.log.12",
+            "hash": "b2e2c7608723f2f340c44b0b3365d6480cae20584227ea284d24eb365dc54c14"
+        },
+        {
+            "date": 1783941489257,
+            "name": "logs/combined-2026-07-13.log.13",
+            "hash": "fa473a317ca84ef459c8526e1fd07c52325880755111897eaa031ceb694e6b22"
+        },
+        {
+            "date": 1784005886532,
+            "name": "logs/combined-2026-07-14.log",
+            "hash": "3db4dbd27b6645e700f1a10f8adc5e2c3ea723891eb8dda2ddf11aa60dd597f4"
+        },
+        {
+            "date": 1784093037221,
+            "name": "logs/combined-2026-07-15.log",
+            "hash": "8692d66b9ea5113cd434bffc062c4e6f343983bf48a7cc3fdf58c7c07e5d287b"
+        }
+    ],
+    "hashType": "sha256"
+}
